@@ -22,7 +22,7 @@ A stranger encountering the public repo sees a real human turning his environmen
 
 <!-- Shipped and confirmed valuable. -->
 
-(None yet — ship to validate)
+- **"Space as code" foundation — toolchain + parametric room shell + render pipeline** (Validated in Phase 2: Parametric Foundation). Pinned OpenSCAD `@snapshot` + BOSL2/QuackWorks submodules with one-command setup (CODE-01); `params.scad` single source of truth on `// ESTIMATED` dims, `include`-not-`use` (CODE-02); composable room shell from params (CODE-03); one-command `make renders` → committed true-F6 PNGs (CODE-05). The repo is visually alive on estimated dimensions before the room is measured. *(Furniture/zone primitives remain Active — Phase 3.)*
 
 ### Active
 
@@ -104,4 +104,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-06-27 after initialization*
+*Last updated: 2026-06-27 after Phase 2 (parametric foundation) completion*
