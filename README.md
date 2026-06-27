@@ -70,7 +70,10 @@ the-bench/
 │   ├── shell.scad                      # Room shell — four walls, floor, estimated dims from params.scad
 │   ├── overview.scad                   # Phase 3 scene assembler — room() + all furniture modules
 │   ├── furniture/
-│   │   └── desk.scad                   # standing_desk() — solid box primitive, estimated dims
+│   │   ├── desk.scad                   # standing_desk() — solid box primitive, estimated dims
+│   │   ├── alex-unit.scad              # alex_unit() — IKEA Alex drawer unit primitive
+│   │   ├── maker-bench.scad            # maker_bench() — electronics bench primitive
+│   │   └── shelving.scad               # shelving_unit() — wall shelving primitive
 │   └── lib/
 │       ├── BOSL2/                      # Submodule: BelfrySCAD/BOSL2 @ v2.0.745
 │       └── QuackWorks/                 # Submodule: AndyLevesque/QuackWorks @ main HEAD
