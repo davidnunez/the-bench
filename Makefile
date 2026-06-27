@@ -21,6 +21,10 @@ GENERATOR := scripts/generate-labels.py
 OPENSCADPATH := $(PWD)/models/lib
 export OPENSCADPATH
 
+# WR-06: per-repo build dir for OpenSCAD --summary-file output.
+# Using $(CURDIR) (Make-intrinsic) keeps this portable and avoids /tmp races.
+SUMMARY_DIR := $(CURDIR)/.build
+
 SHELL_SCAD  := models/shell.scad
 PARAMS      := params.scad
 SYNC_COLORS := scripts/sync-colors.py
@@ -65,14 +69,14 @@ renders: renders/floor-plan.png renders/perspective.png
 # F6 gate: --summary geometry written to temp file; Python asserts facets>0.
 # A fast-preview or missing-submodule empty render emits geometry:null — caught here.
 renders/floor-plan.png: $(SHELL_SCAD) $(PARAMS)
-	@mkdir -p renders
+	@mkdir -p renders $(SUMMARY_DIR)
 	@echo "── renders: floor-plan (F6 / Manifold) ─────────────────────────────────"
 	$(OPENSCAD) -o $@ $(RENDER_FLAGS) --projection o \
 	  --camera 0,0,10000,0,0,0,12000 --autocenter --viewall --imgsize 1200,1200 \
-	  --summary geometry --summary-file /tmp/scad-floor-plan-summary.json $(SHELL_SCAD)
+	  --summary geometry --summary-file $(SUMMARY_DIR)/floor-plan-summary.json $(SHELL_SCAD)
 	@$(PYTHON) -c "\
 import json,sys; \
-d=json.load(open('/tmp/scad-floor-plan-summary.json')); \
+d=json.load(open('$(SUMMARY_DIR)/floor-plan-summary.json')); \
 g=d.get('geometry'); \
 assert g and g.get('facets',0)>0, 'NOT an F6 render — geometry null or facets=0'; \
 print('F6 OK: facets=%d' % g['facets'])"
@@ -128,6 +132,7 @@ verify: check-estimated
 # ── clean ─────────────────────────────────────────────────────────────────────
 clean:
 	@rm -f $(LABELS)
+	@rm -rf $(SUMMARY_DIR)
 	@echo "Removed generated artifacts."
 
 # ── help ──────────────────────────────────────────────────────────────────────
