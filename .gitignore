@@ -13,6 +13,9 @@ Thumbs.db
 *.off
 *.amf
 
+# Render-pipeline scratch (Makefile SUMMARY_DIR — F6 facet-summary JSON, transient)
+.build/
+
 # Editor artifacts
 *.swp
 *.swo
