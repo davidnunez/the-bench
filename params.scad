@@ -56,6 +56,20 @@ DESK_X = 200;   // desk left-edge x position (from west wall interior) // ESTIMA
 DESK_Y = 700;   // desk front-edge y position (from south wall interior) // ESTIMATED
 
 
+// ── IKEA Alex drawer units ─────────────────────────────────────────────────────
+// Reference: IKEA Alex 6-drawer W360 × D580 × H700 mm (IKEA.com product page)
+ALEX_W  = 360;  // Alex unit width                                // ESTIMATED
+ALEX_D  = 580;  // Alex unit depth                                // ESTIMATED
+ALEX_H  = 700;  // Alex unit height (6-drawer standard)           // ESTIMATED
+
+// ── Maker / electronics bench ──────────────────────────────────────────────────
+MAKER_W = 1800; // maker bench width                               // ESTIMATED
+MAKER_D = 700;  // maker bench depth                               // ESTIMATED
+MAKER_H = 900;  // maker bench surface height                      // ESTIMATED
+MAKER_X = 200;  // maker bench x position                          // ESTIMATED
+MAKER_Y = 200;  // maker bench y position (south wall zone)        // ESTIMATED
+
+
 // ── Print scale — locked by ADR-002, NOT estimated ───────────────────────────
 // Full room footprint at 1:25 → ~144 × 168 mm; fits Bambu A1 (256 × 256 mm).
 // Usage: printed_dimension = real_mm * SCALE
