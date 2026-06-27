@@ -139,6 +139,8 @@ verify: check-estimated
 	@grep -q 'Manifold' Makefile
 	@echo "── verify: furniture module files exist ─────────────────────────────────"
 	@test -f models/furniture/desk.scad
+	@test -f models/furniture/alex-unit.scad
+	@test -f models/furniture/maker-bench.scad
 	@echo "── verify: overview.scad exists ─────────────────────────────────────────"
 	@test -f models/overview.scad
 	@grep -q 'module scene' models/overview.scad
