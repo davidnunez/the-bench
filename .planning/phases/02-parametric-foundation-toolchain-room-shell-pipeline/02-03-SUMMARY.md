@@ -158,5 +158,17 @@ Commits exist in git log:
 ## Self-Check: PASSED
 
 ---
+
+## Post-Checkpoint Fix: Outlet Off Door Opening (2026-06-27)
+
+**Defect caught:** During the human-verify checkpoint, the user observed that the electrical outlet mark floated inside the door opening in the committed renders. Root cause: `OUTLET_X=800` placed the outlet at x∈[800,870], which is fully inside the door void x∈[400,1300] (DOOR_X=400, DOOR_W=900). Because the door is a `difference()` subtraction, there is no wall material at that position — the outlet plate had nothing to sit on and appeared suspended in the doorway.
+
+**Fix applied (commit `fa7e410`):**
+- `params.scad`: `OUTLET_X` changed from `800` to `2600` — outlet now spans x∈[2600,2670], on solid south wall between the door (ends at x=1300) and the east wall (starts at x=3450). `// ESTIMATED` marker retained.
+- Guard comment added above `OUTLET_X` in `params.scad` warning that Phase-4 measured values must not reintroduce the doorway collision by placing `OUTLET_X` back in the range [DOOR_X, DOOR_X+DOOR_W].
+- Both PNGs re-rendered: F6 OK, facets=116 (up from 112 — the outlet plate is now on real wall geometry, so the Manifold solid picks up its protrusion). `make verify`, `make sync-colors-check`, and `python3 scripts/check-estimated.py` all exit 0.
+
+**Geometry assertion (one-line PASS):** `outlet x=[2600,2670] is on solid wall — outside door void [400,1300] and clear of east wall (starts at 3450)`.
+
 *Phase: 02-parametric-foundation-toolchain-room-shell-pipeline*
 *Completed: 2026-06-27*
