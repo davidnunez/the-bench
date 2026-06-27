@@ -1,8 +1,8 @@
 ---
 phase: 2
 slug: parametric-foundation-toolchain-room-shell-pipeline
-status: draft
-nyquist_compliant: false
+status: approved
+nyquist_compliant: true
 wave_0_complete: false
 created: 2026-06-27
 ---
@@ -88,11 +88,14 @@ created: 2026-06-27
 
 ## Validation Sign-Off
 
-- [ ] All tasks have an `<automated>` verify or a Wave 0 dependency
-- [ ] Sampling continuity: no 3 consecutive tasks without automated verify
-- [ ] Wave 0 covers all MISSING references
-- [ ] No watch-mode flags
-- [ ] Feedback latency < 5s
-- [ ] `nyquist_compliant: true` set in frontmatter
+- [x] All tasks have an `<automated>` verify or a Wave 0 dependency
+- [x] Sampling continuity: no 3 consecutive tasks without automated verify
+- [x] Wave 0 covers all MISSING references
+- [x] No watch-mode flags
+- [x] Feedback latency < 5s
+- [x] `nyquist_compliant: true` set in frontmatter
 
-**Approval:** pending
+> `wave_0_complete` stays `false` until execution builds the Wave 0 scripts
+> (`sync-colors.py`, `check-estimated.py`); flip it during `/gsd:execute-phase`.
+
+**Approval:** approved 2026-06-27 (plan-checker: plans content-compliant on all Nyquist gates 8a–8e)

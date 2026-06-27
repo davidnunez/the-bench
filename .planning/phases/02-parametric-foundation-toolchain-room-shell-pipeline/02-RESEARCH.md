@@ -427,7 +427,12 @@ git add .gitmodules models/lib && git commit -m "chore: pin BOSL2 v2.0.745 + Qua
 | A5 | QuackWorks pinned to `main` HEAD is acceptable (no release tags exist) | Standard Stack | Low — it is not consumed by Phase 2 code; pin records a reproducible SHA. |
 | A6 | Generated managed block (vs. manual mirror) is the preferred `COLOR_*` mechanism | Pattern 2 / Alternatives | Low — both satisfy SC-2; generated is drift-proof. Planner may choose manual+validation if thinner is preferred. |
 
-## Open Questions
+## Open Questions (RESOLVED — adopted by the Phase 2 plans)
+
+> All four were resolved before planning and the recommendations were adopted in
+> the PLAN.md files: plural `models/`; generated `COLOR_*` block + `--check`;
+> `renders/` created by the Makefile (no committed empty dir); outlets as
+> low-relief `OUTLET_*` marks. Kept here for traceability.
 
 1. **`model/` vs `models/` directory name** — What we know: `.gitignore` (`models/stl/`) and CLAUDE.md (`models/lib/`) use plural; ROADMAP Phase 3 SC uses singular `model/furniture/`. Recommendation: use plural `models/`; reconcile ROADMAP wording in passing.
 2. **`COLOR_*` mechanism: generated vs. manual** — What we know: SC-2 requires "wired from tokens.yaml" (verifiable equality), ADR-004 defers only the *Board→tokens.yaml* automation. Recommendation: generated managed block + `--check` validation (Pattern 2); acceptable fallback is manual mirror + a validation assertion. Either satisfies SC-2.
