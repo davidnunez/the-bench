@@ -24,18 +24,58 @@ This Probe lives in the **Signal Path framework** I use to structure exploratory
 
 ---
 
+## Setup
+
+To reproduce the exact toolchain after cloning:
+
+```bash
+# Clone with submodules in one step
+git clone --recursive https://github.com/davidnunez/the-bench.git
+
+# Or, for an existing clone
+git submodule update --init --recursive
+```
+
+Then install OpenSCAD — **the snapshot (`@snapshot`) cask is required**. The bare `openscad` cask installs the deprecated 2021.01 build, which is incompatible with the QuackWorks organizer library and disabled as of September 2026. Do not use it.
+
+```bash
+brew install --cask openscad@snapshot
+```
+
+After installation, enable the Manifold backend in OpenSCAD Preferences → Advanced → Backend: Manifold. This reduces render time from minutes to seconds on complex models.
+
+To build committed render artifacts:
+
+```bash
+make renders
+```
+
+The `models/lib/` directory contains two pinned library submodules — `BOSL2` (v2.0.745) and `QuackWorks` (main HEAD) — resolvable via `OPENSCADPATH=models/lib`. Both are sourced from their canonical GitHub organizations (BelfrySCAD, AndyLevesque).
+
+---
+
 ## What's in the Repo
 
 ```
 the-bench/
 ├── README.md                           # You are here
 ├── LICENSE                             # MIT 2026 David Nunez
-├── Makefile                            # make labels  make validate  make renders (Phase 2+)
+├── Makefile                            # make labels  make validate  make renders
+├── params.scad                         # Single parameter surface — edit here to change a dimension
 ├── design-system/
 │   ├── tokens.yaml                     # Semantic brand token system (Board-provenance)
 │   └── labels/
 │       └── the-bench-labels.svg        # Generated wordmark + ink-legend card
+├── models/
+│   ├── shell.scad                      # Room shell — four walls, floor, estimated dims from params.scad
+│   └── lib/
+│       ├── BOSL2/                      # Submodule: BelfrySCAD/BOSL2 @ v2.0.745
+│       └── QuackWorks/                 # Submodule: AndyLevesque/QuackWorks @ main HEAD
+├── renders/
+│   ├── floor-plan.png                  # Top-down orthographic (make renders)
+│   └── perspective.png                 # 3/4 perspective view (make renders)
 ├── scripts/
+│   ├── sync-colors.py                  # tokens.yaml → COLOR_* managed block in params.scad
 │   └── generate-labels.py             # token → SVG label generator (~80 lines, PyYAML)
 └── decisions/
     ├── ADR-001-openscad-include-vs-use.md
@@ -56,21 +96,19 @@ The pipeline is intentionally transparent:
 
 1. **Brand tokens** live in `design-system/tokens.yaml` — a pinned snapshot of the Signal Path semantic color system (eight content-type inks, base palette, typography stack). Board-provenance cited; re-synced when the Board changes.
 2. `make labels` runs `scripts/generate-labels.py` → produces the committed SVG (wordmark + ink-legend card).
-3. `make renders` (Phase 2+) runs the OpenSCAD CLI headlessly → committed PNGs. Every render is a buildable, diff-able artifact.
+3. `make renders` runs the OpenSCAD CLI headlessly → committed PNGs. Every render is a buildable, diff-able artifact.
 4. The `.scad` source files under `models/` are the room in code — parametric, git-diffable, plain text. `params.scad` is the single surface you edit to change a dimension.
-
-Phase 1 (current) ships the spine and the design system. Room modeling starts in Phase 2.
 
 ---
 
 ## Status
 
-**Phase 1 — Public Spine + Design System + ADRs.** In progress.
+**Phase 2 — Parametric Foundation.** In progress.
 
 | Phase | What ships | Status |
 |-------|-----------|--------|
-| 1 — Public Spine + Design System + ADRs | README, brand tokens, label SVG, four load-bearing ADRs | In progress |
-| 2 — Parametric Foundation | OpenSCAD installed, `params.scad`, room shell, first committed render | Not started |
+| 1 — Public Spine + Design System + ADRs | README, brand tokens, label SVG, four load-bearing ADRs | Complete |
+| 2 — Parametric Foundation | OpenSCAD installed, `params.scad`, BOSL2 + QuackWorks submodules, room shell, first committed render | In progress |
 | 3 — Furniture Primitives + First Render | Furniture modules, before-state model, on-brand committed render | Not started |
 | 4 — Measurement Refinement | Room measured once; params replaced with real dims | Not started |
 | 5 — Three Modes + Equipment Manifest | Mode annotations, equipment manifest as structured data | Not started |
