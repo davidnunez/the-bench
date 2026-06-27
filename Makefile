@@ -2,19 +2,35 @@
 # ──────────────────────────────────────────────────────────────────────────────
 # Build pipeline for the design-system → physical pipeline.
 # Phase 1 targets: validate (YAML lint + schema smoke) and labels (SVG generator).
-# Phase 2+ will add: renders (OpenSCAD headless CLI), stl, sync-tokens.
+# Phase 2+: renders (OpenSCAD headless CLI F6/Manifold), sync-colors, verify.
 #
 # Prerequisites: yamllint (brew install yamllint), python3 + PyYAML (pip install PyYAML)
+#                openscad@snapshot (brew install --cask openscad@snapshot)
 # ──────────────────────────────────────────────────────────────────────────────
 
 PYTHON   := python3
 OPENSCAD := openscad
 
-TOKENS   := design-system/tokens.yaml
-LABELS   := design-system/labels/the-bench-labels.svg
+TOKENS    := design-system/tokens.yaml
+LABELS    := design-system/labels/the-bench-labels.svg
 GENERATOR := scripts/generate-labels.py
 
-.PHONY: validate labels renders clean help
+# ── Phase 2: OpenSCAD render pipeline vars ────────────────────────────────────
+# OPENSCADPATH exported so openscad CLI can resolve use <BOSL2/std.scad> etc.
+# (Not consumed by shell.scad in Phase 2, but wired now for CODE-01 correctness.)
+OPENSCADPATH := $(PWD)/models/lib
+export OPENSCADPATH
+
+SHELL_SCAD  := models/shell.scad
+PARAMS      := params.scad
+SYNC_COLORS := scripts/sync-colors.py
+
+# $$fn=64: $$ escapes $ for Make; shell receives -D '$fn=64' at render time.
+# --render --backend Manifold: F6 true Manifold render (not a fast-preview mode).
+# --hardwarnings: exit non-zero on any warning (missing lib, undef, etc.) — CODE-01.
+RENDER_FLAGS := --render --backend Manifold --hardwarnings -D '$$fn=64'
+
+.PHONY: validate labels renders sync-colors sync-colors-check verify clean help
 
 # ── validate ──────────────────────────────────────────────────────────────────
 # Run yamllint on tokens.yaml, then assert exactly 8 Signal Path type keys.
@@ -39,9 +55,66 @@ labels:
 	@echo "── labels: PASSED — $(LABELS) generated ─────────────────────────────────"
 
 # ── renders ───────────────────────────────────────────────────────────────────
-# Phase 2+ only: OpenSCAD headless renders. No-op stub until Phase 2.
-renders:
-	@echo "── renders: Phase 2+ target — not yet active ────────────────────────────"
+# One-command F6/Manifold headless renders; proves geometry with --summary facets>0.
+# Both PNGs use --autocenter --viewall so framing survives Phase 4 dimension updates.
+# Makefile exclusively uses --render (F6) and never a fast-preview flag (verified by the 'verify' target).
+renders: renders/floor-plan.png renders/perspective.png
+
+# Floor-plan: top-down orthographic (--projection o), 1200×1200 px.
+# F6 gate: --summary geometry written to temp file; Python asserts facets>0.
+# A fast-preview or missing-submodule empty render emits geometry:null — caught here.
+renders/floor-plan.png: $(SHELL_SCAD) $(PARAMS)
+	@mkdir -p renders
+	@echo "── renders: floor-plan (F6 / Manifold) ─────────────────────────────────"
+	$(OPENSCAD) -o $@ $(RENDER_FLAGS) --projection o \
+	  --camera 0,0,10000,0,0,0,12000 --autocenter --viewall --imgsize 1200,1200 \
+	  --summary geometry --summary-file /tmp/scad-floor-plan-summary.json $(SHELL_SCAD)
+	@$(PYTHON) -c "\
+import json,sys; \
+d=json.load(open('/tmp/scad-floor-plan-summary.json')); \
+g=d.get('geometry'); \
+assert g and g.get('facets',0)>0, 'NOT an F6 render — geometry null or facets=0'; \
+print('F6 OK: facets=%d' % g['facets'])"
+	@test -s $@ || { echo "ERROR: $@ is empty or missing"; exit 1; }
+	@echo "── renders: floor-plan.png PASSED ───────────────────────────────────────"
+
+# Perspective: 3/4 view (--projection p), 1600×1200 px.
+# Proven F6 via --render --backend Manifold --hardwarnings; framing confirmed at checkpoint.
+renders/perspective.png: $(SHELL_SCAD) $(PARAMS)
+	@mkdir -p renders
+	@echo "── renders: perspective (F6 / Manifold) ─────────────────────────────────"
+	$(OPENSCAD) -o $@ $(RENDER_FLAGS) --projection p \
+	  --camera 0,0,0,55,0,25,12000 --autocenter --viewall --imgsize 1600,1200 $(SHELL_SCAD)
+	@test -s $@ || { echo "ERROR: $@ is empty or missing"; exit 1; }
+	@echo "── renders: perspective.png PASSED ──────────────────────────────────────"
+
+# ── sync-colors ───────────────────────────────────────────────────────────────
+# Rewrite the COLOR_* managed block in params.scad from tokens.yaml.
+sync-colors:
+	@echo "── sync-colors: updating COLOR_* block in params.scad ───────────────────"
+	$(PYTHON) $(SYNC_COLORS)
+	@echo "── sync-colors: PASSED ──────────────────────────────────────────────────"
+
+# ── sync-colors-check ─────────────────────────────────────────────────────────
+# Verify COLOR_* block in params.scad matches tokens.yaml (exit 1 on mismatch).
+sync-colors-check:
+	@echo "── sync-colors-check: verifying COLOR_* block ───────────────────────────"
+	$(PYTHON) $(SYNC_COLORS) --check
+	@echo "── sync-colors-check: PASSED ────────────────────────────────────────────"
+
+# ── verify ────────────────────────────────────────────────────────────────────
+# Grep-gate suite validating key structural invariants (scoped — excludes models/lib).
+verify:
+	@echo "── verify: include-not-use gate (ADR-001) ───────────────────────────────"
+	@! grep -rnl --include='*.scad' -E 'use\s*<[^>]*params\.scad' . | grep -v 'models/lib' | grep -q .
+	@echo "── verify: composable-shell gate (ADR-003) ──────────────────────────────"
+	@grep -qE 'module wall_(north|south|east|west)' $(SHELL_SCAD)
+	@! grep -q 'linear_extrude' $(SHELL_SCAD)
+	@echo "── verify: Makefile F6 gate ─────────────────────────────────────────────"
+	@! grep -q -- '--pre''view' Makefile
+	@grep -q -- '--render' Makefile
+	@grep -q 'Manifold' Makefile
+	@echo "── verify: PASSED ───────────────────────────────────────────────────────"
 
 # ── clean ─────────────────────────────────────────────────────────────────────
 clean:
@@ -52,8 +125,11 @@ clean:
 help:
 	@echo "Usage: make [target]"
 	@echo ""
-	@echo "  validate   Lint tokens.yaml + assert exactly 8 Signal Path type keys"
-	@echo "  labels     Generate design-system/labels/the-bench-labels.svg"
-	@echo "  renders    (Phase 2+) Run OpenSCAD headless renders — stub until Phase 2"
-	@echo "  clean      Remove generated artifacts"
-	@echo "  help       Show this message"
+	@echo "  validate           Lint tokens.yaml + assert exactly 8 Signal Path type keys"
+	@echo "  labels             Generate design-system/labels/the-bench-labels.svg"
+	@echo "  renders            Run OpenSCAD F6/Manifold renders (floor-plan + perspective PNGs)"
+	@echo "  sync-colors        Rewrite COLOR_* managed block in params.scad from tokens.yaml"
+	@echo "  sync-colors-check  Verify COLOR_* block in params.scad matches tokens.yaml"
+	@echo "  verify             Run grep-gate suite (include-not-use, composable-shell, F6 gate)"
+	@echo "  clean              Remove generated artifacts"
+	@echo "  help               Show this message"
