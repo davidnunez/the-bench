@@ -60,7 +60,7 @@ The `models/lib/` directory contains two pinned library submodules — `BOSL2` (
 the-bench/
 ├── README.md                           # You are here
 ├── LICENSE                             # MIT 2026 David Nunez
-├── Makefile                            # make labels  make validate  make renders
+├── Makefile                            # make labels  make validate  make renders  make check-estimated
 ├── params.scad                         # Single parameter surface — edit here to change a dimension
 ├── design-system/
 │   ├── tokens.yaml                     # Semantic brand token system (Board-provenance)
@@ -76,6 +76,7 @@ the-bench/
 │   └── perspective.png                 # 3/4 perspective view (make renders)
 ├── scripts/
 │   ├── sync-colors.py                  # tokens.yaml → COLOR_* managed block in params.scad
+│   ├── check-estimated.py              # asserts every dimension carries // ESTIMATED (run via make check-estimated)
 │   └── generate-labels.py             # token → SVG label generator (~80 lines, PyYAML)
 └── decisions/
     ├── ADR-001-openscad-include-vs-use.md

@@ -30,7 +30,7 @@ SYNC_COLORS := scripts/sync-colors.py
 # --hardwarnings: exit non-zero on any warning (missing lib, undef, etc.) — CODE-01.
 RENDER_FLAGS := --render --backend Manifold --hardwarnings -D '$$fn=64'
 
-.PHONY: validate labels renders sync-colors sync-colors-check verify clean help
+.PHONY: validate labels renders sync-colors sync-colors-check check-estimated verify clean help
 
 # ── validate ──────────────────────────────────────────────────────────────────
 # Run yamllint on tokens.yaml, then assert exactly 8 Signal Path type keys.
@@ -102,9 +102,17 @@ sync-colors-check:
 	$(PYTHON) $(SYNC_COLORS) --check
 	@echo "── sync-colors-check: PASSED ────────────────────────────────────────────"
 
+# ── check-estimated ───────────────────────────────────────────────────────────
+# Assert every numeric dimension constant in params.scad carries // ESTIMATED.
+# Guards against Phase 4 drift: no surveyed value may ship without its marker.
+check-estimated:
+	@echo "── check-estimated: ESTIMATED-marker gate ───────────────────────────────"
+	$(PYTHON) scripts/check-estimated.py
+	@echo "── check-estimated: PASSED ──────────────────────────────────────────────"
+
 # ── verify ────────────────────────────────────────────────────────────────────
 # Grep-gate suite validating key structural invariants (scoped — excludes models/lib).
-verify:
+verify: check-estimated
 	@echo "── verify: include-not-use gate (ADR-001) ───────────────────────────────"
 	@! grep -rnl --include='*.scad' -E 'use\s*<[^>]*params\.scad' . | grep -v 'models/lib' | grep -q .
 	@echo "── verify: composable-shell gate (ADR-003) ──────────────────────────────"
@@ -130,6 +138,7 @@ help:
 	@echo "  renders            Run OpenSCAD F6/Manifold renders (floor-plan + perspective PNGs)"
 	@echo "  sync-colors        Rewrite COLOR_* managed block in params.scad from tokens.yaml"
 	@echo "  sync-colors-check  Verify COLOR_* block in params.scad matches tokens.yaml"
-	@echo "  verify             Run grep-gate suite (include-not-use, composable-shell, F6 gate)"
+	@echo "  check-estimated    Assert every numeric dimension in params.scad carries // ESTIMATED"
+	@echo "  verify             Run all structural gates (check-estimated + grep-gates)"
 	@echo "  clean              Remove generated artifacts"
 	@echo "  help               Show this message"
