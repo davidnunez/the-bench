@@ -15,7 +15,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Public Spine + Design System + ADRs** - Live public repo with thesis, brand tokens, label template SVG, and load-bearing ADRs — zero dependency on OpenSCAD or measuring the room (completed 2026-06-27)
 - [x] **Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline** - OpenSCAD installed and pinned, `params.scad` with estimated dims, room shell renderable, Makefile pipeline produces committed PNGs (completed 2026-06-27)
-- [ ] **Phase 3: Furniture Primitives + First On-Brand Render** - Furniture and zone modules complete the before-state model; first on-brand committed render ships before measurement
+- [x] **Phase 3: Furniture Primitives + First On-Brand Render** - Furniture and zone modules complete the before-state model; first on-brand committed render ships before measurement (completed 2026-06-27)
 - [ ] **Phase 4: Measurement Refinement + As-Is Layout** - Room measured exactly once; estimated params replaced with real dims; model renders the actual before-state
 - [ ] **Phase 5: Three Modes + Equipment Manifest** - Three modes annotated in model per zone; equipment manifest validated as structured data
 - [ ] **Phase 6: Doll-House Export + Physical Print** - Room model exported to STL; doll-house 3D-printed and photographed as the v1 capstone pulse — the prelude artifact that hands off to the v2 physical redesign, not the project's end
@@ -104,7 +104,7 @@ Plans:
 
 **Wave 3** *(blocked on Wave 2 completion)*
 
-- [ ] 03-03-PLAN.md — Human-verify: on-brand visual quality + inline GitHub display (DSGN-02, SPINE-02)
+- [x] 03-03-PLAN.md — Human-verify: on-brand visual quality + inline GitHub display (DSGN-02, SPINE-02)
 
 ### Phase 4: Measurement Refinement + As-Is Layout
 
@@ -158,7 +158,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 |-------|----------------|--------|-----------|
 | 1. Public Spine + Design System + ADRs | 4/4 | Complete   | 2026-06-27 |
 | 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 3/3 | Complete   | 2026-06-27 |
-| 3. Furniture Primitives + First On-Brand Render | 2/3 | In Progress|  |
+| 3. Furniture Primitives + First On-Brand Render | 3/3 | Complete   | 2026-06-27 |
 | 4. Measurement Refinement + As-Is Layout | 0/TBD | Not started | - |
 | 5. Three Modes + Equipment Manifest | 0/TBD | Not started | - |
 | 6. Doll-House Export + Physical Print | 0/TBD | Not started | - |
