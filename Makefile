@@ -141,6 +141,7 @@ verify: check-estimated
 	@test -f models/furniture/desk.scad
 	@test -f models/furniture/alex-unit.scad
 	@test -f models/furniture/maker-bench.scad
+	@test -f models/furniture/shelving.scad
 	@echo "── verify: overview.scad exists ─────────────────────────────────────────"
 	@test -f models/overview.scad
 	@grep -q 'module scene' models/overview.scad
