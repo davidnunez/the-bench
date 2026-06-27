@@ -82,18 +82,22 @@ Plans:
 
 ### Phase 3: Furniture Primitives + First On-Brand Render
 
-**Goal**: Furniture and zone modules bring the before-state model to life; all committed renders apply the brand palette via `COLOR_*` constants; the first on-brand render ships before the room is measured, satisfying the load-bearing inversion over v0
+**Goal**: As a builder working in public, I want to ship the Bench's before-state rendered on-brand inline in the README, so that a stranger who finds the repo wants to follow along.
 **Mode:** mvp
 **Depends on**: Phase 2
 **Requirements**: SPINE-02, CODE-04, DSGN-02
 **Success Criteria** (what must be TRUE):
 
-  1. The standing desk, Alex units, maker bench, and shelving are modeled as reusable parametric modules in `model/furniture/` and compose correctly into zone files
+  1. The standing desk, Alex units, maker bench, and shelving are modeled as reusable parametric modules in `models/furniture/` and compose correctly into zone files
   2. Zone files assemble shell + furniture; at least two zone view PNGs are committed (top-down floor plan + isometric overview)
   3. All committed renders use `COLOR_*` constants from `params.scad` — the brand palette is visible in rendered output without any manual color override
   4. A stranger visiting the GitHub repo sees committed renders inline in README without taking any rendering step — the repo is visually alive before the room is measured
 
-**Plans**: TBD
+**Plans**: 3 plans (Wave 1: 03-01 · Wave 2: 03-02 · Wave 3: 03-03 checkpoint)
+Plans:
+- [ ] 03-01-PLAN.md — First on-brand render in README: standing-desk slice end-to-end (params + desk.scad + overview.scad + Makefile + README embeds) (SPINE-02, CODE-04, DSGN-02)
+- [ ] 03-02-PLAN.md — Complete the before-state furniture set: Alex units + maker bench + shelving modules composed and re-rendered (CODE-04, DSGN-02)
+- [ ] 03-03-PLAN.md — Human-verify: on-brand visual quality + inline GitHub display (DSGN-02, SPINE-02)
 
 ### Phase 4: Measurement Refinement + As-Is Layout
 
@@ -147,7 +151,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 |-------|----------------|--------|-----------|
 | 1. Public Spine + Design System + ADRs | 4/4 | Complete   | 2026-06-27 |
 | 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 3/3 | Complete   | 2026-06-27 |
-| 3. Furniture Primitives + First On-Brand Render | 0/TBD | Not started | - |
+| 3. Furniture Primitives + First On-Brand Render | 0/3 | Not started | - |
 | 4. Measurement Refinement + As-Is Layout | 0/TBD | Not started | - |
 | 5. Three Modes + Equipment Manifest | 0/TBD | Not started | - |
 | 6. Doll-House Export + Physical Print | 0/TBD | Not started | - |
