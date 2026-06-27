@@ -105,13 +105,14 @@ def generate_block(t):
         "// reserved/unbound — present but MUST NOT be used"
         " until the Board assigns them (ADR-004):"
     )
-    reserved_parts = []
+    reserved_items = []
     for key, data in reserved.items():
         name    = f"COLOR_{key.upper()}"
         hex_val = data["hex"]
-        reserved_parts.append(f'// {name} = "{hex_val}";')
-    # Emit all reserved inks on one commented line (RESEARCH Pattern 2 shape)
-    lines.append(" ".join(reserved_parts))
+        reserved_items.append(f'{name} = "{hex_val}";')
+    # Emit all reserved inks on one commented line (RESEARCH Pattern 2 shape):
+    # // COLOR_COBALT = "#2f5da8"; COLOR_INDIGO = "#5b53b0";
+    lines.append("// " + " ".join(reserved_items))
 
     # END marker
     lines.append(END)

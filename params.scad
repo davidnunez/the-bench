@@ -1,0 +1,75 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// params.scad — single source of truth: room dims, print scale, colour system
+// ─────────────────────────────────────────────────────────────────────────────
+//
+// LEAF-LEVEL FILE — do not add include <...> or use <...> lines here (ADR-001).
+// All constants use UPPER_SNAKE_CASE so consuming files can use lower_case
+// locals without accidentally shadowing them (ADR-001 naming convention).
+//
+// Dimension marker: every numeric constant that represents a real-world
+// measurement carries a trailing // ESTIMATED comment. Phase 4 (BFOR-01)
+// will replace each with a surveyed value and remove the marker.
+//
+// Color block: managed by scripts/sync-colors.py — do NOT hand-edit the
+// region between the BEGIN/END markers. Regenerate: make sync-colors
+// ─────────────────────────────────────────────────────────────────────────────
+
+
+// ── Room footprint (millimetres, real-world dimensions) ───────────────────────
+ROOM_W = 3600;  // room width  (east–west axis)          // ESTIMATED
+ROOM_D = 4200;  // room depth  (north–south axis)         // ESTIMATED
+ROOM_H = 2400;  // ceiling height above finished floor    // ESTIMATED
+
+
+// ── Walls ─────────────────────────────────────────────────────────────────────
+WALL_T = 150;   // wall thickness                         // ESTIMATED
+
+
+// ── Door opening (south wall) ────────────────────────────────────────────────
+DOOR_W = 900;   // door clear opening width               // ESTIMATED
+DOOR_H = 2100;  // door clear opening height              // ESTIMATED
+DOOR_X = 400;   // door left edge x-position on south wall // ESTIMATED
+
+
+// ── Window (north wall) ──────────────────────────────────────────────────────
+WINDOW_W    = 1200;  // window clear opening width        // ESTIMATED
+WINDOW_H    = 1000;  // window clear opening height       // ESTIMATED
+WINDOW_SILL = 900;   // sill height above finished floor  // ESTIMATED
+WINDOW_X    = 1200;  // window left edge x-pos (north wall) // ESTIMATED
+
+
+// ── Electrical outlet markers (low-relief, south wall — render-only, ADR note) ─
+OUTLET_W = 70;   // outlet plate width                    // ESTIMATED
+OUTLET_H = 100;  // outlet plate height                   // ESTIMATED
+OUTLET_X = 800;  // first outlet left edge x-position     // ESTIMATED
+
+
+// ── Print scale — locked by ADR-002, NOT estimated ───────────────────────────
+// Full room footprint at 1:25 → ~144 × 168 mm; fits Bambu A1 (256 × 256 mm).
+// Usage: printed_dimension = real_mm * SCALE
+SCALE = 1/25;   // doll-house print scale — printed = real_mm * SCALE
+
+
+// ── Render resolution — development default (ADR-001) ────────────────────────
+// Interactive preview and iteration: $fn = 12 (fast, rough facets)
+// Committed render artifacts + STL exports: raised to 64 via the Makefile
+//   -D '$fn=64' override ONLY — never edit $fn here for render quality.
+$fn = 12;
+
+
+// ── BEGIN GENERATED COLORS — from design-system/tokens.yaml. Do not edit by hand. ──
+// Regenerate: make sync-colors
+COLOR_PAPER      = "#f5efe2";   // base.paper — background / cream (base tone, no type meaning)
+COLOR_INK        = "#1a1820";   // base.ink — structure / near-black (base tone, no type meaning)
+COLOR_SURFACE    = "#ede7d5";   // base.surface — card background (base tone, no type meaning)
+COLOR_SIGNAL     = "#c63c82";   // type: signal (magenta) — USE ONLY for signal-typed content
+COLOR_PROBE      = "#4a2a57";   // type: probe (aubergine) — The Bench identity ink
+COLOR_PULSE      = "#e59a7d";   // type: pulse (soft coral)
+COLOR_BROADCAST  = "#ec6a43";   // type: broadcast (persimmon)
+COLOR_MODULE     = "#d7a53a";   // type: module (amber)
+COLOR_CADENCE    = "#8a5410";   // type: cadence (brown)
+COLOR_COMPONENT  = "#15807c";   // type: component (teal)
+COLOR_SCHEMATIC  = "#2e7d52";   // type: schematic (green)
+// reserved/unbound — present but MUST NOT be used until the Board assigns them (ADR-004):
+// COLOR_COBALT = "#2f5da8"; COLOR_INDIGO = "#5b53b0";
+// ── END GENERATED COLORS ──
