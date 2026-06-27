@@ -529,22 +529,22 @@ Phase 3 must show "the brand palette visible in rendered output" (DSGN-02). ADR-
 
 **If A3 is wrong (9-drawer units):** Change `ALEX_H = 700` to `ALEX_H = 1159` and `ALEX_D = 580` to `ALEX_D = 479` in params.scad. Single-file update.
 
-## Open Questions
+## Open Questions (RESOLVED)
 
 1. **How many Alex units and what configuration?**
    - What we know: ROADMAP says "Alex units" (plural, no count or drawer config specified)
    - What's unclear: 2× 6-drawer, 2× 9-drawer, or a mix?
-   - Recommendation: Seed with 2× 6-drawer (H700) as estimated. Phase 4 confirms; changing config is a single params.scad update.
+   - RESOLVED: Seed with 2× 6-drawer (H700) as `// ESTIMATED` in params.scad. Phase 4 confirms the real count/config; changing it is a single params.scad update. Plan 03-02 implements this.
 
 2. **Exact furniture layout for the "before state"?**
    - What we know: Room is 3600×4200mm (estimated); door is south wall; window is north wall
    - What's unclear: Which wall the desk faces, which zone the maker bench occupies, shelving location
-   - Recommendation: Overview.scad uses plausible estimated positions (desk along north/east, maker bench south, shelving east wall). These are visual placeholders; Phase 4 places them accurately. The Phase 3 render just needs to show "furniture in a room" — not the exact pre-measurement layout.
+   - RESOLVED: overview.scad uses plausible estimated positions (desk along north/east, maker bench south, shelving east wall) as visual placeholders; Phase 4 places them accurately. The Phase 3 render only needs to show "furniture in a room," not the exact pre-measurement layout. Plans 03-01/03-02 implement this.
 
 3. **Should the two render targets remain as `floor-plan.png` + `perspective.png`, or should Phase 3 rename to `overview-floor-plan.png` etc.?**
    - What we know: Phase 2 committed `renders/floor-plan.png` and `renders/perspective.png`; README (Phase 3) will embed them
-   - What's unclear: Whether renaming communicates the phase provenance or just creates confusion
-   - Recommendation: Keep existing names — the README can contextualize them with caption text ("Phase 3 — estimated dimensions"). The git diff of the PNG files is the observable proof-of-work.
+   - What's unclear: Whether renaming communicates phase provenance or just creates confusion
+   - RESOLVED: Keep existing names — the README contextualizes them with caption text ("Phase 3 — estimated dimensions"). The git diff of the PNG files is the observable proof-of-work. Plans keep the existing target names.
 
 ## Environment Availability
 
