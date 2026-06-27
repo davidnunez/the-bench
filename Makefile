@@ -40,8 +40,9 @@ validate:
 	@$(PYTHON) -c "\
 import yaml, sys; \
 t = yaml.safe_load(open('$(TOKENS)')); \
-n = len(t.get('types', {})); \
-assert n == 8, f'Expected 8 type keys, found {n}: {list(t[\"types\"].keys())}'; \
+assert isinstance(t, dict), 'tokens.yaml is empty or not a mapping'; \
+types = t.get('types') or {}; \
+assert len(types) == 8, f'Expected 8 type keys, found {len(types)}: {list(types.keys())}'; \
 print('types: OK (8 types)')"
 	@echo "── validate: PASSED ─────────────────────────────────────────────────────"
 
