@@ -35,6 +35,16 @@ _BLOCK_RE = re.compile(
     re.DOTALL,
 )
 
+# WR-02: hex value validation — must be exactly #RRGGBB
+_HEX_RE = re.compile(r"^#[0-9a-fA-F]{6}$")
+
+
+def _hex(v: str) -> str:
+    """Validate that v is a CSS hex color (#RRGGBB). Raises SystemExit on failure."""
+    if not _HEX_RE.match(str(v)):
+        raise SystemExit(f"ERROR: invalid hex value in tokens.yaml: {v!r} — expected #RRGGBB")
+    return v
+
 
 def load():
     """Load tokens using yaml.safe_load (never yaml.load)."""
@@ -85,14 +95,14 @@ def generate_block(t):
     # Base tones: COLOR_PAPER, COLOR_INK, COLOR_SURFACE
     for key in ("paper", "ink", "surface"):
         name    = f"COLOR_{key.upper()}"
-        hex_val = base[key]["hex"]
+        hex_val = _hex(base[key]["hex"])   # WR-02: validate before interpolating
         role    = base_roles[key]
         lines.append(f'{name:<16} = "{hex_val}";   // base.{key} — {role}')
 
     # Type inks: COLOR_SIGNAL … COLOR_SCHEMATIC (ordered as tokens.yaml)
     for type_name, data in types.items():
         name    = f"COLOR_{type_name.upper()}"
-        hex_val = data["bg"]
+        hex_val = _hex(data["bg"])          # WR-02: validate before interpolating
         label, extra = type_notes.get(type_name, ("", ""))
         comment = f"type: {type_name}"
         if label:
@@ -108,7 +118,7 @@ def generate_block(t):
     reserved_items = []
     for key, data in reserved.items():
         name    = f"COLOR_{key.upper()}"
-        hex_val = data["hex"]
+        hex_val = _hex(data["hex"])         # WR-02: validate before interpolating
         reserved_items.append(f'{name} = "{hex_val}";')
     # Emit all reserved inks on one commented line (RESEARCH Pattern 2 shape):
     # // COLOR_COBALT = "#2f5da8"; COLOR_INDIGO = "#5b53b0";
@@ -121,8 +131,12 @@ def generate_block(t):
 
 
 def splice(content, block):
-    """Replace the managed COLOR_* block in params.scad content with block."""
-    new_content, count = _BLOCK_RE.subn(block, content)
+    """Replace the managed COLOR_* block in params.scad content with block.
+
+    WR-02: uses a callable replacement (lambda) so backslashes and group
+    references inside `block` are never reinterpreted as a regex template.
+    """
+    new_content, count = _BLOCK_RE.subn(lambda _m: block, content)  # literal replacement
     if count == 0:
         raise SystemExit(
             f"ERROR: managed color block not found in {PARAMS}.\n"
