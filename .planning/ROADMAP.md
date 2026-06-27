@@ -100,7 +100,7 @@ Plans:
 
 **Wave 2** *(blocked on Wave 1 completion)*
 
-- [ ] 03-02-PLAN.md — Complete the before-state furniture set: Alex units + maker bench + shelving modules composed and re-rendered (CODE-04, DSGN-02)
+- [x] 03-02-PLAN.md — Complete the before-state furniture set: Alex units + maker bench + shelving modules composed and re-rendered (CODE-04, DSGN-02)
 
 **Wave 3** *(blocked on Wave 2 completion)*
 
@@ -158,7 +158,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 |-------|----------------|--------|-----------|
 | 1. Public Spine + Design System + ADRs | 4/4 | Complete   | 2026-06-27 |
 | 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 3/3 | Complete   | 2026-06-27 |
-| 3. Furniture Primitives + First On-Brand Render | 1/3 | In Progress|  |
+| 3. Furniture Primitives + First On-Brand Render | 2/3 | In Progress|  |
 | 4. Measurement Refinement + As-Is Layout | 0/TBD | Not started | - |
 | 5. Three Modes + Equipment Manifest | 0/TBD | Not started | - |
 | 6. Doll-House Export + Physical Print | 0/TBD | Not started | - |
