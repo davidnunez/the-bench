@@ -52,29 +52,32 @@ OUTLET_X = 2600; // first outlet left edge x-position     // ESTIMATED
 DESK_W = 1600;  // standing desk width (x-axis)                    // ESTIMATED
 DESK_D = 750;   // standing desk depth (y-axis)                    // ESTIMATED
 DESK_H = 900;   // desk work-surface height                        // ESTIMATED
-DESK_X = 200;   // desk left-edge x position (from west wall interior) // ESTIMATED
-DESK_Y = 700;   // desk front-edge y position (from south wall interior) // ESTIMATED
+DESK_X = 300;   // desk left-edge x position (against north wall, west side) // ESTIMATED
+DESK_Y = 3300;  // desk back-edge y position (DESK against north wall: ROOM_D-WALL_T-DESK_D) // ESTIMATED
 
 
 // ── Shelving ───────────────────────────────────────────────────────────────────
 SHELF_W = 800;  // shelving unit width                             // ESTIMATED
 SHELF_D = 250;  // shelving unit depth (wall-mounted shallow)      // ESTIMATED
 SHELF_H = 1800; // shelving unit height                            // ESTIMATED
-SHELF_X = 2500; // shelving x position                             // ESTIMATED
-SHELF_Y = 200;  // shelving y position                             // ESTIMATED
+SHELF_X = 200;  // shelving x position (west side, free-standing)   // ESTIMATED
+SHELF_Y = 2700; // shelving y position (between maker bench and desk) // ESTIMATED
 
 // ── IKEA Alex drawer units ─────────────────────────────────────────────────────
 // Reference: IKEA Alex 6-drawer W360 × D580 × H700 mm (IKEA.com product page)
 ALEX_W  = 360;  // Alex unit width                                // ESTIMATED
 ALEX_D  = 580;  // Alex unit depth                                // ESTIMATED
 ALEX_H  = 700;  // Alex unit height (6-drawer standard)           // ESTIMATED
+ALEX_X  = 2450; // first Alex unit x (north wall, east of window)  // ESTIMATED
+ALEX_Y  = 3470; // Alex units y (against north wall: ROOM_D-WALL_T-ALEX_D) // ESTIMATED
+ALEX_GAP = 90;  // gap between the two Alex units                  // ESTIMATED
 
 // ── Maker / electronics bench ──────────────────────────────────────────────────
 MAKER_W = 1800; // maker bench width                               // ESTIMATED
 MAKER_D = 700;  // maker bench depth                               // ESTIMATED
 MAKER_H = 900;  // maker bench surface height                      // ESTIMATED
-MAKER_X = 200;  // maker bench x position                          // ESTIMATED
-MAKER_Y = 200;  // maker bench y position (south wall zone)        // ESTIMATED
+MAKER_X = 800;  // maker bench x position (center island)          // ESTIMATED
+MAKER_Y = 1900; // maker bench y position (center of room)         // ESTIMATED
 
 
 // ── Print scale — locked by ADR-002, NOT estimated ───────────────────────────

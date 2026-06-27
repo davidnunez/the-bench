@@ -18,17 +18,21 @@ use <furniture/shelving.scad>        // imports shelving_unit()
 module scene() {
     room();    // shell: walls, floor, door, window, outlet
 
+    // Standing desk — against north wall, west side (under window run)
     translate([DESK_X, DESK_Y, WALL_T])
         standing_desk();
 
-    translate([DESK_X + DESK_W + 50, DESK_Y, WALL_T])
-        alex_unit();                                          // ESTIMATED X offset
-    translate([DESK_X + DESK_W + ALEX_W + 100, DESK_Y, WALL_T])
-        alex_unit();                                          // ESTIMATED second unit
+    // Two Alex units — against north wall, east of the window
+    translate([ALEX_X, ALEX_Y, WALL_T])
+        alex_unit();
+    translate([ALEX_X + ALEX_W + ALEX_GAP, ALEX_Y, WALL_T])
+        alex_unit();
 
+    // Maker / electronics bench — free-standing island in the room centre
     translate([MAKER_X, MAKER_Y, WALL_T])
         maker_bench();
 
+    // Shelving — west side, between the bench and the desk run
     translate([SHELF_X, SHELF_Y, WALL_T])
         shelving_unit();
 }
