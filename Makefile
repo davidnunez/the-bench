@@ -142,6 +142,9 @@ verify: check-estimated
 	@echo "── verify: overview.scad exists ─────────────────────────────────────────"
 	@test -f models/overview.scad
 	@grep -q 'module scene' models/overview.scad
+	@echo "── verify: README has render embeds ─────────────────────────────────────"
+	@grep -q 'renders/floor-plan.png' README.md
+	@grep -q 'renders/perspective.png' README.md
 	@echo "── verify: PASSED ───────────────────────────────────────────────────────"
 
 # ── clean ─────────────────────────────────────────────────────────────────────
