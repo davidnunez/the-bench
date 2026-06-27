@@ -79,7 +79,6 @@ Plans:
 
 - [x] 02-03-PLAN.md — Composable room shell + Makefile F6/Manifold render pipeline → first committed PNGs (CODE-03, CODE-05)
 
-
 ### Phase 3: Furniture Primitives + First On-Brand Render
 
 **Goal**: As a builder working in public, I want to ship the Bench's before-state rendered on-brand inline in the README, so that a stranger who finds the repo wants to follow along.
@@ -95,8 +94,16 @@ Plans:
 
 **Plans**: 3 plans (Wave 1: 03-01 · Wave 2: 03-02 · Wave 3: 03-03 checkpoint)
 Plans:
+**Wave 1**
+
 - [ ] 03-01-PLAN.md — First on-brand render in README: standing-desk slice end-to-end (params + desk.scad + overview.scad + Makefile + README embeds) (SPINE-02, CODE-04, DSGN-02)
+
+**Wave 2** *(blocked on Wave 1 completion)*
+
 - [ ] 03-02-PLAN.md — Complete the before-state furniture set: Alex units + maker bench + shelving modules composed and re-rendered (CODE-04, DSGN-02)
+
+**Wave 3** *(blocked on Wave 2 completion)*
+
 - [ ] 03-03-PLAN.md — Human-verify: on-brand visual quality + inline GitHub display (DSGN-02, SPINE-02)
 
 ### Phase 4: Measurement Refinement + As-Is Layout
