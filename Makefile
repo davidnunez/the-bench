@@ -25,8 +25,10 @@ export OPENSCADPATH
 # Using $(CURDIR) (Make-intrinsic) keeps this portable and avoids /tmp races.
 SUMMARY_DIR := $(CURDIR)/.build
 
-SHELL_SCAD  := models/shell.scad
-PARAMS      := params.scad
+SHELL_SCAD     := models/shell.scad
+PARAMS         := params.scad
+OVERVIEW_SCAD  := models/overview.scad
+FURNITURE_SCAD := $(wildcard models/furniture/*.scad)
 SYNC_COLORS := scripts/sync-colors.py
 
 # $$fn=64: $$ escapes $ for Make; shell receives -D '$fn=64' at render time.
@@ -135,6 +137,11 @@ verify: check-estimated
 	@! grep -q -- '--pre''view' Makefile
 	@grep -q -- '--render' Makefile
 	@grep -q 'Manifold' Makefile
+	@echo "── verify: furniture module files exist ─────────────────────────────────"
+	@test -f models/furniture/desk.scad
+	@echo "── verify: overview.scad exists ─────────────────────────────────────────"
+	@test -f models/overview.scad
+	@grep -q 'module scene' models/overview.scad
 	@echo "── verify: PASSED ───────────────────────────────────────────────────────"
 
 # ── clean ─────────────────────────────────────────────────────────────────────
