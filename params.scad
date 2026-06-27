@@ -39,9 +39,13 @@ WINDOW_X    = 1200;  // window left edge x-pos (north wall) // ESTIMATED
 
 
 // ── Electrical outlet markers (low-relief, south wall — render-only, ADR note) ─
+// GUARD: OUTLET_X must remain outside the door void [DOOR_X, DOOR_X+DOOR_W].
+// Current door void: x ∈ [400, 1300] (DOOR_X=400, DOOR_W=900).
+// Phase-4 measured values MUST NOT move OUTLET_X back into this range or the
+// outlet plate will float in the doorway with no wall behind it.
 OUTLET_W = 70;   // outlet plate width                    // ESTIMATED
 OUTLET_H = 100;  // outlet plate height                   // ESTIMATED
-OUTLET_X = 800;  // first outlet left edge x-position     // ESTIMATED
+OUTLET_X = 2600; // first outlet left edge x-position     // ESTIMATED
 
 
 // ── Print scale — locked by ADR-002, NOT estimated ───────────────────────────
