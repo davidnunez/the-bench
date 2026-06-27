@@ -13,6 +13,7 @@ use <shell.scad>                     // imports room() — top-level room() call
 use <furniture/desk.scad>            // imports standing_desk()
 use <furniture/alex-unit.scad>       // imports alex_unit()
 use <furniture/maker-bench.scad>     // imports maker_bench()
+use <furniture/shelving.scad>        // imports shelving_unit()
 
 module scene() {
     room();    // shell: walls, floor, door, window, outlet
@@ -27,6 +28,9 @@ module scene() {
 
     translate([MAKER_X, MAKER_Y, WALL_T])
         maker_bench();
+
+    translate([SHELF_X, SHELF_Y, WALL_T])
+        shelving_unit();
 }
 
 scene();   // top-level: renders directly; silently ignored when use'd

@@ -56,6 +56,13 @@ DESK_X = 200;   // desk left-edge x position (from west wall interior) // ESTIMA
 DESK_Y = 700;   // desk front-edge y position (from south wall interior) // ESTIMATED
 
 
+// ── Shelving ───────────────────────────────────────────────────────────────────
+SHELF_W = 800;  // shelving unit width                             // ESTIMATED
+SHELF_D = 250;  // shelving unit depth (wall-mounted shallow)      // ESTIMATED
+SHELF_H = 1800; // shelving unit height                            // ESTIMATED
+SHELF_X = 2500; // shelving x position                             // ESTIMATED
+SHELF_Y = 200;  // shelving y position                             // ESTIMATED
+
 // ── IKEA Alex drawer units ─────────────────────────────────────────────────────
 // Reference: IKEA Alex 6-drawer W360 × D580 × H700 mm (IKEA.com product page)
 ALEX_W  = 360;  // Alex unit width                                // ESTIMATED
