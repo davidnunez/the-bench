@@ -14,7 +14,7 @@ The Bench is a living, version-controlled model of a physical home office/studio
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Public Spine + Design System + ADRs** - Live public repo with thesis, brand tokens, label template SVG, and load-bearing ADRs — zero dependency on OpenSCAD or measuring the room (completed 2026-06-27)
-- [ ] **Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline** - OpenSCAD installed and pinned, `params.scad` with estimated dims, room shell renderable, Makefile pipeline produces committed PNGs
+- [x] **Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline** - OpenSCAD installed and pinned, `params.scad` with estimated dims, room shell renderable, Makefile pipeline produces committed PNGs (completed 2026-06-27)
 - [ ] **Phase 3: Furniture Primitives + First On-Brand Render** - Furniture and zone modules complete the before-state model; first on-brand committed render ships before measurement
 - [ ] **Phase 4: Measurement Refinement + As-Is Layout** - Room measured exactly once; estimated params replaced with real dims; model renders the actual before-state
 - [ ] **Phase 5: Three Modes + Equipment Manifest** - Three modes annotated in model per zone; equipment manifest validated as structured data
@@ -77,7 +77,7 @@ Plans:
 
 **Wave 2** *(blocked on 02-01)*
 
-- [ ] 02-03-PLAN.md — Composable room shell + Makefile F6/Manifold render pipeline → first committed PNGs (CODE-03, CODE-05)
+- [x] 02-03-PLAN.md — Composable room shell + Makefile F6/Manifold render pipeline → first committed PNGs (CODE-03, CODE-05)
 
 
 ### Phase 3: Furniture Primitives + First On-Brand Render
@@ -146,7 +146,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Public Spine + Design System + ADRs | 4/4 | Complete   | 2026-06-27 |
-| 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 2/3 | In Progress|  |
+| 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 3/3 | Complete   | 2026-06-27 |
 | 3. Furniture Primitives + First On-Brand Render | 0/TBD | Not started | - |
 | 4. Measurement Refinement + As-Is Layout | 0/TBD | Not started | - |
 | 5. Three Modes + Equipment Manifest | 0/TBD | Not started | - |

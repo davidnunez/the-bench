@@ -34,9 +34,9 @@ Requirements for the initial release (the "Before + Spine" milestone). Each maps
 
 - [x] **CODE-01**: OpenSCAD toolchain installed and pinned — `openscad@snapshot` + BOSL2 + the QuackWorks submodule — reproducible via a documented one-command setup
 - [x] **CODE-02**: `params.scad` is the single source of truth for room dimensions, seeded with **estimated** values that do not block the build (`include`, never `use`)
-- [ ] **CODE-03**: Parametric room shell (walls, door, window, outlets) is modeled from `params.scad`
+- [x] **CODE-03**: Parametric room shell (walls, door, window, outlets) is modeled from `params.scad`
 - [ ] **CODE-04**: Furniture & zone primitives (standing desk, Alex units, maker bench, shelving) are modeled as reusable modules
-- [ ] **CODE-05**: A one-command render pipeline (Makefile) produces committed top-down floor-plan + perspective PNGs via the F6 (Manifold) backend
+- [x] **CODE-05**: A one-command render pipeline (Makefile) produces committed top-down floor-plan + perspective PNGs via the F6 (Manifold) backend
 - [x] **CODE-06**: Architecture Decision Records lock the load-bearing early choices — `include`-vs-`use`, and the doll-house print scale (e.g. 1:25 vs 1:50)
 
 ### Before-State Model
@@ -121,9 +121,9 @@ Which phases cover which requirements. Updated after roadmap creation.
 | DSGN-03 | Phase 1: Public Spine + Design System + ADRs | Complete |
 | CODE-01 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Complete |
 | CODE-02 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Complete |
-| CODE-03 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Pending |
+| CODE-03 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Complete |
 | CODE-04 | Phase 3: Furniture Primitives + First On-Brand Render | Pending |
-| CODE-05 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Pending |
+| CODE-05 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Complete |
 | CODE-06 | Phase 1: Public Spine + Design System + ADRs | Complete |
 | BFOR-01 | Phase 4: Measurement Refinement + As-Is Layout | Pending |
 | BFOR-02 | Phase 4: Measurement Refinement + As-Is Layout | Pending |
