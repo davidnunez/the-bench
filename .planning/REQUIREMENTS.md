@@ -20,14 +20,14 @@ Requirements for the initial release (the "Before + Spine" milestone). Each maps
 ### Spine (Public Artifact)
 
 - [x] **SPINE-01**: Public README frames the probe — the before→alive thesis, environment-as-provenance, "over-engineering is the hook," the identity one-liner, and a back-link to the governing Board Signal
-- [ ] **SPINE-02**: The repo ships its first public proof-of-work (a committed render) **before** the room is measured
+- [x] **SPINE-02**: The repo ships its first public proof-of-work (a committed render) **before** the room is measured
 - [x] **SPINE-03**: A pulse-ready proof-of-work artifact is produced and logged in-repo at the end of every phase (broadcasting itself stays out of repo)
 - [x] **SPINE-04**: Repo carries an appropriate open LICENSE and public-facing metadata for a build-in-public project
 
 ### Design System
 
 - [x] **DSGN-01**: In-repo design tokens encode the refreshed palette (cream `#f5efe2` / near-black `#1a1820` / terracotta `#ec6a43` / plum `#4a2a57` / magenta `#c63c82`) and type (Archivo / Newsreader / IBM Plex Mono)
-- [ ] **DSGN-02**: Renders apply the brand palette so even early/boring renders are on-brand and shareable
+- [x] **DSGN-02**: Renders apply the brand palette so even early/boring renders are on-brand and shareable
 - [x] **DSGN-03**: Brand tokens drive printable physical signage / bin-label templates (SVG) from the same source of truth
 
 ### Space-as-Code Foundation
@@ -35,7 +35,7 @@ Requirements for the initial release (the "Before + Spine" milestone). Each maps
 - [x] **CODE-01**: OpenSCAD toolchain installed and pinned — `openscad@snapshot` + BOSL2 + the QuackWorks submodule — reproducible via a documented one-command setup
 - [x] **CODE-02**: `params.scad` is the single source of truth for room dimensions, seeded with **estimated** values that do not block the build (`include`, never `use`)
 - [x] **CODE-03**: Parametric room shell (walls, door, window, outlets) is modeled from `params.scad`
-- [ ] **CODE-04**: Furniture & zone primitives (standing desk, Alex units, maker bench, shelving) are modeled as reusable modules
+- [x] **CODE-04**: Furniture & zone primitives (standing desk, Alex units, maker bench, shelving) are modeled as reusable modules
 - [x] **CODE-05**: A one-command render pipeline (Makefile) produces committed top-down floor-plan + perspective PNGs via the F6 (Manifold) backend
 - [x] **CODE-06**: Architecture Decision Records lock the load-bearing early choices — `include`-vs-`use`, and the doll-house print scale (e.g. 1:25 vs 1:50)
 
@@ -113,16 +113,16 @@ Which phases cover which requirements. Updated after roadmap creation.
 | Requirement | Phase | Status |
 |-------------|-------|--------|
 | SPINE-01 | Phase 1: Public Spine + Design System + ADRs | Complete |
-| SPINE-02 | Phase 3: Furniture Primitives + First On-Brand Render | Pending |
+| SPINE-02 | Phase 3: Furniture Primitives + First On-Brand Render | Complete |
 | SPINE-03 | Phase 1: Public Spine + Design System + ADRs | Complete |
 | SPINE-04 | Phase 1: Public Spine + Design System + ADRs | Complete |
 | DSGN-01 | Phase 1: Public Spine + Design System + ADRs | Complete |
-| DSGN-02 | Phase 3: Furniture Primitives + First On-Brand Render | Pending |
+| DSGN-02 | Phase 3: Furniture Primitives + First On-Brand Render | Complete |
 | DSGN-03 | Phase 1: Public Spine + Design System + ADRs | Complete |
 | CODE-01 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Complete |
 | CODE-02 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Complete |
 | CODE-03 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Complete |
-| CODE-04 | Phase 3: Furniture Primitives + First On-Brand Render | Pending |
+| CODE-04 | Phase 3: Furniture Primitives + First On-Brand Render | Complete |
 | CODE-05 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Complete |
 | CODE-06 | Phase 1: Public Spine + Design System + ADRs | Complete |
 | BFOR-01 | Phase 4: Measurement Refinement + As-Is Layout | Pending |

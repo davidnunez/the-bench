@@ -96,7 +96,7 @@ Plans:
 Plans:
 **Wave 1**
 
-- [ ] 03-01-PLAN.md — First on-brand render in README: standing-desk slice end-to-end (params + desk.scad + overview.scad + Makefile + README embeds) (SPINE-02, CODE-04, DSGN-02)
+- [x] 03-01-PLAN.md — First on-brand render in README: standing-desk slice end-to-end (params + desk.scad + overview.scad + Makefile + README embeds) (SPINE-02, CODE-04, DSGN-02)
 
 **Wave 2** *(blocked on Wave 1 completion)*
 
@@ -158,7 +158,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 |-------|----------------|--------|-----------|
 | 1. Public Spine + Design System + ADRs | 4/4 | Complete   | 2026-06-27 |
 | 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 3/3 | Complete   | 2026-06-27 |
-| 3. Furniture Primitives + First On-Brand Render | 0/3 | Not started | - |
+| 3. Furniture Primitives + First On-Brand Render | 1/3 | In Progress|  |
 | 4. Measurement Refinement + As-Is Layout | 0/TBD | Not started | - |
 | 5. Three Modes + Equipment Manifest | 0/TBD | Not started | - |
 | 6. Doll-House Export + Physical Print | 0/TBD | Not started | - |
