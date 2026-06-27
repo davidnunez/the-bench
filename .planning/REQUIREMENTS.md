@@ -32,7 +32,7 @@ Requirements for the initial release (the "Before + Spine" milestone). Each maps
 
 ### Space-as-Code Foundation
 
-- [ ] **CODE-01**: OpenSCAD toolchain installed and pinned — `openscad@snapshot` + BOSL2 + the QuackWorks submodule — reproducible via a documented one-command setup
+- [x] **CODE-01**: OpenSCAD toolchain installed and pinned — `openscad@snapshot` + BOSL2 + the QuackWorks submodule — reproducible via a documented one-command setup
 - [x] **CODE-02**: `params.scad` is the single source of truth for room dimensions, seeded with **estimated** values that do not block the build (`include`, never `use`)
 - [ ] **CODE-03**: Parametric room shell (walls, door, window, outlets) is modeled from `params.scad`
 - [ ] **CODE-04**: Furniture & zone primitives (standing desk, Alex units, maker bench, shelving) are modeled as reusable modules
@@ -119,7 +119,7 @@ Which phases cover which requirements. Updated after roadmap creation.
 | DSGN-01 | Phase 1: Public Spine + Design System + ADRs | Complete |
 | DSGN-02 | Phase 3: Furniture Primitives + First On-Brand Render | Pending |
 | DSGN-03 | Phase 1: Public Spine + Design System + ADRs | Complete |
-| CODE-01 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Pending |
+| CODE-01 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Complete |
 | CODE-02 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Complete |
 | CODE-03 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Pending |
 | CODE-04 | Phase 3: Furniture Primitives + First On-Brand Render | Pending |

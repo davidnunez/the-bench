@@ -73,7 +73,7 @@ Plans:
 **Wave 1**
 
 - [x] 02-01-PLAN.md — params.scad single source of truth: estimated dims + SCALE + tokens-derived COLOR_* + check gates (CODE-02)
-- [ ] 02-02-PLAN.md — Pin BOSL2 + QuackWorks submodules under models/lib + one-command reproducible setup docs (CODE-01)
+- [x] 02-02-PLAN.md — Pin BOSL2 + QuackWorks submodules under models/lib + one-command reproducible setup docs (CODE-01)
 
 **Wave 2** *(blocked on 02-01)*
 
@@ -146,7 +146,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Public Spine + Design System + ADRs | 4/4 | Complete   | 2026-06-27 |
-| 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 1/3 | In Progress|  |
+| 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 2/3 | In Progress|  |
 | 3. Furniture Primitives + First On-Brand Render | 0/TBD | Not started | - |
 | 4. Measurement Refinement + As-Is Layout | 0/TBD | Not started | - |
 | 5. Three Modes + Equipment Manifest | 0/TBD | Not started | - |
