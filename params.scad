@@ -48,6 +48,14 @@ OUTLET_H = 100;  // outlet plate height                   // ESTIMATED
 OUTLET_X = 2600; // first outlet left edge x-position     // ESTIMATED
 
 
+// ── Furniture — standing-desk zone ────────────────────────────────────────────
+DESK_W = 1600;  // standing desk width (x-axis)                    // ESTIMATED
+DESK_D = 750;   // standing desk depth (y-axis)                    // ESTIMATED
+DESK_H = 900;   // desk work-surface height                        // ESTIMATED
+DESK_X = 200;   // desk left-edge x position (from west wall interior) // ESTIMATED
+DESK_Y = 700;   // desk front-edge y position (from south wall interior) // ESTIMATED
+
+
 // ── Print scale — locked by ADR-002, NOT estimated ───────────────────────────
 // Full room footprint at 1:25 → ~144 × 168 mm; fits Bambu A1 (256 × 256 mm).
 // Usage: printed_dimension = real_mm * SCALE

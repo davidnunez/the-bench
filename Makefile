@@ -70,12 +70,12 @@ renders: renders/floor-plan.png renders/perspective.png
 # Floor-plan: top-down orthographic (--projection o), 1200×1200 px.
 # F6 gate: --summary geometry written to temp file; Python asserts facets>0.
 # A fast-preview or missing-submodule empty render emits geometry:null — caught here.
-renders/floor-plan.png: $(SHELL_SCAD) $(PARAMS)
+renders/floor-plan.png: $(OVERVIEW_SCAD) $(FURNITURE_SCAD) $(SHELL_SCAD) $(PARAMS)
 	@mkdir -p renders $(SUMMARY_DIR)
 	@echo "── renders: floor-plan (F6 / Manifold) ─────────────────────────────────"
 	$(OPENSCAD) -o $@ $(RENDER_FLAGS) --projection o \
 	  --camera 0,0,10000,0,0,0,12000 --autocenter --viewall --imgsize 1200,1200 \
-	  --summary geometry --summary-file $(SUMMARY_DIR)/floor-plan-summary.json $(SHELL_SCAD)
+	  --summary geometry --summary-file $(SUMMARY_DIR)/floor-plan-summary.json $(OVERVIEW_SCAD)
 	@$(PYTHON) -c "\
 import json,sys; \
 d=json.load(open('$(SUMMARY_DIR)/floor-plan-summary.json')); \
@@ -88,12 +88,12 @@ print('F6 OK: facets=%d' % g['facets'])"
 # Perspective: 3/4 view (--projection p), 1600×1200 px.
 # F6 gate: --summary geometry written to SUMMARY_DIR; Python asserts facets>0
 # (same gate as floor-plan — a degenerate/empty-geometry render is caught here too).
-renders/perspective.png: $(SHELL_SCAD) $(PARAMS)
+renders/perspective.png: $(OVERVIEW_SCAD) $(FURNITURE_SCAD) $(SHELL_SCAD) $(PARAMS)
 	@mkdir -p renders $(SUMMARY_DIR)
 	@echo "── renders: perspective (F6 / Manifold) ─────────────────────────────────"
 	$(OPENSCAD) -o $@ $(RENDER_FLAGS) --projection p \
 	  --camera 0,0,0,55,0,25,12000 --autocenter --viewall --imgsize 1600,1200 \
-	  --summary geometry --summary-file $(SUMMARY_DIR)/perspective-summary.json $(SHELL_SCAD)
+	  --summary geometry --summary-file $(SUMMARY_DIR)/perspective-summary.json $(OVERVIEW_SCAD)
 	@$(PYTHON) -c "\
 import json,sys; \
 d=json.load(open('$(SUMMARY_DIR)/perspective-summary.json')); \
