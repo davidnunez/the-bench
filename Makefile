@@ -84,12 +84,20 @@ print('F6 OK: facets=%d' % g['facets'])"
 	@echo "── renders: floor-plan.png PASSED ───────────────────────────────────────"
 
 # Perspective: 3/4 view (--projection p), 1600×1200 px.
-# Proven F6 via --render --backend Manifold --hardwarnings; framing confirmed at checkpoint.
+# F6 gate: --summary geometry written to SUMMARY_DIR; Python asserts facets>0
+# (same gate as floor-plan — a degenerate/empty-geometry render is caught here too).
 renders/perspective.png: $(SHELL_SCAD) $(PARAMS)
-	@mkdir -p renders
+	@mkdir -p renders $(SUMMARY_DIR)
 	@echo "── renders: perspective (F6 / Manifold) ─────────────────────────────────"
 	$(OPENSCAD) -o $@ $(RENDER_FLAGS) --projection p \
-	  --camera 0,0,0,55,0,25,12000 --autocenter --viewall --imgsize 1600,1200 $(SHELL_SCAD)
+	  --camera 0,0,0,55,0,25,12000 --autocenter --viewall --imgsize 1600,1200 \
+	  --summary geometry --summary-file $(SUMMARY_DIR)/perspective-summary.json $(SHELL_SCAD)
+	@$(PYTHON) -c "\
+import json,sys; \
+d=json.load(open('$(SUMMARY_DIR)/perspective-summary.json')); \
+g=d.get('geometry'); \
+assert g and g.get('facets',0)>0, 'NOT an F6 render — geometry null or facets=0'; \
+print('F6 OK: facets=%d' % g['facets'])"
 	@test -s $@ || { echo "ERROR: $@ is empty or missing"; exit 1; }
 	@echo "── renders: perspective.png PASSED ──────────────────────────────────────"
 
