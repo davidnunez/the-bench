@@ -1,0 +1,6 @@
+[submodule "models/lib/BOSL2"]
+	path = models/lib/BOSL2
+	url = https://github.com/BelfrySCAD/BOSL2.git
+[submodule "models/lib/QuackWorks"]
+	path = models/lib/QuackWorks
+	url = https://github.com/AndyLevesque/QuackWorks.git
