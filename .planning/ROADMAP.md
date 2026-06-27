@@ -67,7 +67,18 @@ Plans:
   3. Running `make renders` produces valid top-plan and perspective PNGs of the room shell and commits them without any manual OpenSCAD GUI step
   4. The Makefile enforces F6 (Manifold) as the only render backend for committed artifacts — F5 preview is never used for output committed to the repo
 
-**Plans**: TBD
+**Plans**: 3 plans (Wave 1: 02-01, 02-02 parallel · Wave 2: 02-03)
+Plans:
+
+**Wave 1**
+
+- [ ] 02-01-PLAN.md — params.scad single source of truth: estimated dims + SCALE + tokens-derived COLOR_* + check gates (CODE-02)
+- [ ] 02-02-PLAN.md — Pin BOSL2 + QuackWorks submodules under models/lib + one-command reproducible setup docs (CODE-01)
+
+**Wave 2** *(blocked on 02-01)*
+
+- [ ] 02-03-PLAN.md — Composable room shell + Makefile F6/Manifold render pipeline → first committed PNGs (CODE-03, CODE-05)
+
 
 ### Phase 3: Furniture Primitives + First On-Brand Render
 
@@ -135,7 +146,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Public Spine + Design System + ADRs | 4/4 | Complete   | 2026-06-27 |
-| 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 0/TBD | Not started | - |
+| 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 0/3 | Planned | - |
 | 3. Furniture Primitives + First On-Brand Render | 0/TBD | Not started | - |
 | 4. Measurement Refinement + As-Is Layout | 0/TBD | Not started | - |
 | 5. Three Modes + Equipment Manifest | 0/TBD | Not started | - |
