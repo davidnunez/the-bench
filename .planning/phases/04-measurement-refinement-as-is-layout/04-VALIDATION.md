@@ -1,11 +1,15 @@
 ---
 phase: 04
 slug: measurement-refinement-as-is-layout
-status: draft
-nyquist_compliant: false
+status: planned
+nyquist_compliant: true
 wave_0_complete: false
 created: 2026-06-27
 ---
+
+> `nyquist_compliant: true` — every executable task maps to an automated Make/grep/render
+> check or a Wave 0 dependency (see Per-Task Verification Map). `wave_0_complete` stays
+> `false` until execution builds the `check-measured` gate (plan 04-02, Wave 1).
 
 # Phase 04 — Validation Strategy
 
@@ -80,6 +84,6 @@ created: 2026-06-27
 - [ ] Wave 0 covers the `check-measured` gate inversion + geometry guards
 - [ ] No watch-mode flags (single-shot `make` invocations only)
 - [ ] Feedback latency < 90s
-- [ ] `nyquist_compliant: true` set in frontmatter once the planner maps every task
+- [x] `nyquist_compliant: true` set in frontmatter — every task maps to an automated check or Wave 0 dep
 
-**Approval:** pending
+**Approval:** approved 2026-06-27 (plan-checker PASS after research-resolution fix)

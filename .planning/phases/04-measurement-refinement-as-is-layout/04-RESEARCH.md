@@ -689,27 +689,35 @@ make verify                ← all structural invariants (Gate 1.4)
 
 ---
 
-## Open Questions
+## Open Questions (RESOLVED)
+
+All four questions are resolved in the Phase 4 plan design (04-01/04-02/04-03). The
+resolutions below are reflected in concrete plan tasks; remaining numeric values are
+filled by David's one-time measurement (the `autonomous: false` checkpoint in 04-03).
 
 1. **Door hinge side on west wall**
    - What we know: Door is on west wall, just north of closet (D-04). Sketch shows arc.
    - What's unclear: Which jamb is the hinge — north or south of the door opening?
    - Recommendation: Determine from the sketch image (the arc curves toward the hinge side). If unclear, use south-jamb hinge (closest to closet, as suggested by "just north of the closet" language). Can be updated after measurement with no structural change.
+   - **RESOLVED:** South-jamb hinge. Plan 04-01 Task 3 places `door_swing_arc()` at the south jamb in `overview.scad`. Re-tunable after measurement with no structural change.
 
 2. **Closet height (CLOSET_H)**
    - What we know: The closet is a box intruding into the room; it has four walls and a ceiling.
    - What's unclear: Is the closet height = ROOM_H (full ceiling) or less? Does it have a shelf/ceiling at a different height?
    - Recommendation: Measure from the closet's ceiling slab to the floor. Default assumption: CLOSET_H ≈ ROOM_H (closet goes to the room ceiling). Can be a separate measured value.
+   - **RESOLVED:** CLOSET_H is a measured value (worksheet Group D, 04-02), transcribed in 04-03 Task 2. Default to ROOM_H if the closet runs to the ceiling.
 
 3. **OUTLET_X new position and guard**
    - What we know: OUTLET_X is currently estimated at 2600mm on the south wall. After Phase 4, the old guard ("not in door void") is invalid because the door moved.
    - What's unclear: Where exactly is the outlet in the real room? Is it on the south wall near the desk, or elsewhere?
    - Recommendation: Measure and record. New guard: outlet must not be inside closet x-footprint AND must not be behind vent location. Document inline in params.scad.
+   - **RESOLVED:** Measured value (worksheet, 04-02) transcribed in 04-03 Task 2. Re-derived guard `OUTLET_X >= CLOSET_X + CLOSET_W` added in 04-01 Task 1 and sanity-checked in 04-03 Task 2 (D-14).
 
 4. **Are there outlets on other walls?**
    - What we know: Current model has one outlet on south wall. D-04/D-06 confirm vent=south, outlet=somewhere on south wall.
    - What's unclear: Whether there are outlets on north, east, or west walls to model.
    - Recommendation: D-deferred item in CONTEXT.md: "Enumerating every outlet/radiator beyond what's measured as-is now." Measure and add one south-wall outlet for Phase 4; defer additional outlets to Phase 5.
+   - **RESOLVED:** Deferred per CONTEXT.md Deferred Ideas / D-14 — Phase 4 models one south-wall outlet; additional outlets are added as encountered, not a Phase 4 completeness gate.
 
 ---
 
