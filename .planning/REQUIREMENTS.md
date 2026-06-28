@@ -42,7 +42,7 @@ Requirements for the initial release (the "Before + Spine" milestone). Each maps
 ### Before-State Model
 
 - [ ] **BFOR-01**: The room is measured and the estimated `params.scad` values are replaced with real measurements (the single, non-blocking measurement refinement)
-- [ ] **BFOR-02**: The room is modeled **as-is** with the current furniture layout
+- [x] **BFOR-02**: The room is modeled **as-is** with the current furniture layout
 - [ ] **BFOR-03**: The three modes (deep-focus / creator-filming / electronics-maker) are annotated in the model per zone
 - [ ] **BFOR-04**: An equipment/inventory manifest (YAML) captures current items as structured data, validated (yamllint + schema)
 
@@ -126,7 +126,7 @@ Which phases cover which requirements. Updated after roadmap creation.
 | CODE-05 | Phase 2: Parametric Foundation — Toolchain + Room Shell + Pipeline | Complete |
 | CODE-06 | Phase 1: Public Spine + Design System + ADRs | Complete |
 | BFOR-01 | Phase 4: Measurement Refinement + As-Is Layout | Pending |
-| BFOR-02 | Phase 4: Measurement Refinement + As-Is Layout | Pending |
+| BFOR-02 | Phase 4: Measurement Refinement + As-Is Layout | Complete |
 | BFOR-03 | Phase 5: Three Modes + Equipment Manifest | Pending |
 | BFOR-04 | Phase 5: Three Modes + Equipment Manifest | Pending |
 | DOLL-01 | Phase 6: Doll-House Export + Physical Print | Pending |

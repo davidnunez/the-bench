@@ -2,15 +2,15 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: completed
-stopped_at: Phase 4 planned (3 plans, plan-checker PASS)
-last_updated: "2026-06-27T23:50:19.781Z"
-last_activity: 2026-06-27 -- Phase 04 planned (3 plans, 2 waves)
+status: executing
+stopped_at: "Phase 4 planned — 3 plans verified, ready for /gsd:execute-phase 04"
+last_updated: "2026-06-28T00:38:13.635Z"
+last_activity: 2026-06-28 -- Phase 04 execution started
 progress:
   total_phases: 6
   completed_phases: 3
-  total_plans: 10
-  completed_plans: 10
+  total_plans: 13
+  completed_plans: 11
   percent: 50
 ---
 
@@ -21,16 +21,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-06-27)
 
 **Core value:** A stranger encountering the public repo sees a real human turning his environment into a reproducible, expressive, lovingly over-engineered system — and wants to follow along.
-**Current focus:** Phase 04 — measurement-refinement-as-is-layout (PLANNED, ready to execute)
+**Current focus:** Phase 04 — measurement-refinement-as-is-layout
 
 ## Current Position
 
-Phase: 04 — PLANNED
-Plan: 0 of 3 executed
-Status: Phase 04 planned (3 plans / 2 waves); Wave 2 (04-03) pauses for David's physical measurement
-Last activity: 2026-06-27 -- Phase 04 planned, plan-checker PASS after research-resolution fix
+Phase: 04 (measurement-refinement-as-is-layout) — EXECUTING
+Plan: 2 of 3
+Status: Executing Phase 04
+Last activity: 2026-06-28 -- Phase 04 execution started
 
-Progress: [█████████░] 90%
+Progress: [█████████░] 85%
 
 ## Performance Metrics
 
@@ -59,6 +59,7 @@ Progress: [█████████░] 90%
 | Phase 02-parametric-foundation-toolchain-room-shell-pipeline P02 | 5min | 2 tasks | 4 files |
 | Phase 02-parametric-foundation-toolchain-room-shell-pipeline P03 | 15min | 3 tasks | 4 files |
 | Phase 03-furniture-primitives-first-on-brand-render P01 | 8min | 2 tasks | 7 files |
+| Phase 04-measurement-refinement-as-is-layout P01 | 15min | 3 tasks | 5 files |
 
 ## Accumulated Context
 
@@ -110,6 +111,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-06-27T23:50:19.777Z
+Last session: 2026-06-28T00:38:13.631Z
 Stopped at: Phase 4 planned — 3 plans verified, ready for /gsd:execute-phase 04
 Resume file: .planning/phases/04-measurement-refinement-as-is-layout/04-01-PLAN.md

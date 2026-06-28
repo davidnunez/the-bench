@@ -122,7 +122,7 @@ Plans:
 Plans:
 **Wave 1**
 
-- [ ] 04-01-PLAN.md — As-is structural reorientation: door→west, window→east, SW closet_block, south vent_mark, furniture repositioned (BFOR-02)
+- [x] 04-01-PLAN.md — As-is structural reorientation: door→west, window→east, SW closet_block, south vent_mark, furniture repositioned (BFOR-02)
 - [ ] 04-02-PLAN.md — Validation infra: inverted check-measured gate + grouped measurement worksheet (BFOR-01)
 
 **Wave 2** *(blocked on Wave 1 + David's physical measurement)*
@@ -168,6 +168,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 | 1. Public Spine + Design System + ADRs | 4/4 | Complete   | 2026-06-27 |
 | 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 3/3 | Complete   | 2026-06-27 |
 | 3. Furniture Primitives + First On-Brand Render | 3/3 | Complete   | 2026-06-27 |
-| 4. Measurement Refinement + As-Is Layout | 0/3 | Not started | - |
+| 4. Measurement Refinement + As-Is Layout | 1/3 | In Progress|  |
 | 5. Three Modes + Equipment Manifest | 0/TBD | Not started | - |
 | 6. Doll-House Export + Physical Print | 0/TBD | Not started | - |
