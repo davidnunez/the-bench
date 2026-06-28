@@ -118,7 +118,16 @@ Plans:
   2. Running `make renders` after measurement regenerates all PNGs; the git diff on render files is the observable visual proof that real measurements changed the model
   3. The room is modeled as-is: walls, door swing, window placement, and current furniture positions match the actual measured room
 
-**Plans**: TBD
+**Plans**: 3 plans (Wave 1: 04-01, 04-02 parallel · Wave 2: 04-03 — measurement gate)
+Plans:
+**Wave 1**
+
+- [ ] 04-01-PLAN.md — As-is structural reorientation: door→west, window→east, SW closet_block, south vent_mark, furniture repositioned (BFOR-02)
+- [ ] 04-02-PLAN.md — Validation infra: inverted check-measured gate + grouped measurement worksheet (BFOR-01)
+
+**Wave 2** *(blocked on Wave 1 + David's physical measurement)*
+
+- [ ] 04-03-PLAN.md — Measure once, transcribe to params.scad (0 ESTIMATED), flip Makefile gate, regenerate render diff (BFOR-01, BFOR-02)
 
 ### Phase 5: Three Modes + Equipment Manifest
 
@@ -159,6 +168,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 | 1. Public Spine + Design System + ADRs | 4/4 | Complete   | 2026-06-27 |
 | 2. Parametric Foundation — Toolchain + Room Shell + Pipeline | 3/3 | Complete   | 2026-06-27 |
 | 3. Furniture Primitives + First On-Brand Render | 3/3 | Complete   | 2026-06-27 |
-| 4. Measurement Refinement + As-Is Layout | 0/TBD | Not started | - |
+| 4. Measurement Refinement + As-Is Layout | 0/3 | Not started | - |
 | 5. Three Modes + Equipment Manifest | 0/TBD | Not started | - |
 | 6. Doll-House Export + Physical Print | 0/TBD | Not started | - |
