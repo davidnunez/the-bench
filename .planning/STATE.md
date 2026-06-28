@@ -3,9 +3,9 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: completed
-stopped_at: Phase 4 context gathered
+stopped_at: Phase 4 planned (3 plans, plan-checker PASS)
 last_updated: "2026-06-27T23:50:19.781Z"
-last_activity: 2026-06-27 -- Phase 03 marked complete
+last_activity: 2026-06-27 -- Phase 04 planned (3 plans, 2 waves)
 progress:
   total_phases: 6
   completed_phases: 3
@@ -21,14 +21,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-06-27)
 
 **Core value:** A stranger encountering the public repo sees a real human turning his environment into a reproducible, expressive, lovingly over-engineered system — and wants to follow along.
-**Current focus:** Phase 03 — furniture-primitives-first-on-brand-render
+**Current focus:** Phase 04 — measurement-refinement-as-is-layout (PLANNED, ready to execute)
 
 ## Current Position
 
-Phase: 03 — COMPLETE
-Plan: 3 of 3
-Status: Phase 03 complete
-Last activity: 2026-06-27 -- Phase 03 marked complete
+Phase: 04 — PLANNED
+Plan: 0 of 3 executed
+Status: Phase 04 planned (3 plans / 2 waves); Wave 2 (04-03) pauses for David's physical measurement
+Last activity: 2026-06-27 -- Phase 04 planned, plan-checker PASS after research-resolution fix
 
 Progress: [█████████░] 90%
 
@@ -111,5 +111,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-06-27T23:50:19.777Z
-Stopped at: Phase 4 context gathered
-Resume file: .planning/phases/04-measurement-refinement-as-is-layout/04-CONTEXT.md
+Stopped at: Phase 4 planned — 3 plans verified, ready for /gsd:execute-phase 04
+Resume file: .planning/phases/04-measurement-refinement-as-is-layout/04-01-PLAN.md
