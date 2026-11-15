@@ -19,6 +19,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [ ] **Phase 4: Measurement Refinement + As-Is Layout** - Room measured exactly once; estimated params replaced with real dims; model renders the actual before-state
 - [ ] **Phase 5: Three Modes + Equipment Manifest** - Three modes annotated in model per zone; equipment manifest validated as structured data
 - [ ] **Phase 6: Doll-House Export + Physical Print** - Room model exported to STL; doll-house 3D-printed and photographed as the v1 capstone pulse — the prelude artifact that hands off to the v2 physical redesign, not the project's end
+- [ ] **Phase 6.1: Declutter Triage — inventory, sort, dispatch** (INSERTED) - The office is inventoried and pared to only what stays; everything else is dispatched or parked as a named follow-up. Runs Sun 2026-11-15, before the 🎨 style and 📐 layout passes
 
 ## North Star — Next Milestone (v2, not yet scoped)
 
@@ -158,10 +159,30 @@ Plans:
 
 **Plans**: TBD
 
+### Phase 6.1: Declutter Triage — inventory, sort, dispatch (INSERTED)
+
+**Goal**: The office holds only what is staying. Everything in the room has been seen once, put in exactly one of six buckets, and either dispatched (trash out, recycling and donations bagged, other-room items delivered) or parked as a named follow-up project. The kept items are captured as a coarse inventory that feeds the style and layout passes and seeds the Phase 5 manifest.
+**Mode:** mvp
+**Depends on**: Nothing. Inserted 2026-11-14: it is step 1 of the W46 ONE Thing (declutter → style pass → layout pass), so it runs ahead of Phases 4-03/5/6. The decimal number keeps it out of the way of Phases 7–8 (v1.1 Style & Aesthetics, on branch `worktree-style-milestone`), which it precedes in time.
+**Requirements**: DCL-01, DCL-02, DCL-03 (phase-local, defined in 06.1-CONTEXT.md)
+**Scope guard**: Triage and first dispatch only. Where kept things go, how they are stored, and what to buy are the style and layout passes, not this phase.
+**Success Criteria** (what must be TRUE):
+
+  1. `inventory/office-keep.yaml` lists every kept item or group, by zone, with a category and, where useful, a photo reference. It is coarse: groups, not screws.
+  2. `inventory/follow-ups.md` lists every PARK item as a project with a first physical action (e.g. "greenclover: power on, update, list what's worth keeping").
+  3. Trash is out of the house; donate is bagged and in the car or by the door; recycling and e-waste are boxed for drop-off; other-room items are delivered. Nothing sits in the room waiting on a decision.
+  4. Before and after photos of each zone are committed under `pulses/002-declutter/` as the phase's pulse.
+
+**Plans**: 1 plan (Wave 1: 06.1-01 live run with David, a checkpoint)
+Plans:
+**Wave 1**
+
+- [ ] 06.1-01-PLAN.md — Live triage run: stage → inventory sweep → sort → dispatch → capture (DCL-01, DCL-02, DCL-03). Run sheet: `06.1-RUN-SHEET.md`
+
 ## Progress
 
 **Execution Order:**
-Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
+Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 (6.1 is inserted and runs first, on 2026-11-15)
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
@@ -171,3 +192,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 | 4. Measurement Refinement + As-Is Layout | 2/3 | In Progress|  |
 | 5. Three Modes + Equipment Manifest | 0/TBD | Not started | - |
 | 6. Doll-House Export + Physical Print | 0/TBD | Not started | - |
+| 6.1. Declutter Triage — inventory, sort, dispatch (INSERTED) | 0/1 | Planned | - |

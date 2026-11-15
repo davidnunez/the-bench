@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: executing
+status: planned
 stopped_at: "Phase 4 planned — 3 plans verified, ready for /gsd:execute-phase 04"
-last_updated: "2026-06-28T00:41:11.924Z"
+last_updated: "2026-11-15T04:54:36.253Z"
 last_activity: 2026-06-28 -- Phase 04 execution started
 progress:
-  total_phases: 6
+  total_phases: 7
   completed_phases: 3
   total_plans: 13
   completed_plans: 12
-  percent: 50
+  percent: 43
 ---
 
 # Project State
@@ -25,9 +25,9 @@ See: .planning/PROJECT.md (updated 2026-06-27)
 
 ## Current Position
 
-Phase: 04 (measurement-refinement-as-is-layout) — EXECUTING
-Plan: 3 of 3
-Status: Executing Phase 04
+Phase: 06.1 (declutter-triage-inventory-sort-dispatch) — PLANNED, runs Sun 2026-11-15 11:00
+Plan: 0 of 1 (06.1-01 — live run with David)
+Status: Phase 06.1 planned; 04-03 measuring still open
 Last activity: 2026-06-28 -- Phase 04 execution started
 
 Progress: [█████████░] 92%
@@ -62,6 +62,10 @@ Progress: [█████████░] 92%
 | Phase 04-measurement-refinement-as-is-layout P01 | 15min | 3 tasks | 5 files |
 
 ## Accumulated Context
+
+### Roadmap Evolution
+
+- Phase 06.1 inserted after Phase 6: Declutter Triage — inventory, sort, dispatch (W46 ONE Thing step 1; runs Sun 2026-11-15 before style + layout passes) (URGENT)
 
 ### Decisions
 

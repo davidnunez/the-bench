@@ -1,0 +1,25 @@
+# Office KEEP inventory — what stays in the office after Phase 6.1 triage.
+# Coarse by design: groups, not screws. Claude appends live; David talks.
+# Feeds the style + layout passes; Phase 5 promotes entries into
+# inventory/manifest.yaml (adds mode tags + schema, BFOR-04).
+#
+# Fields:
+#   id:       <zone>-<nn>
+#   name:     what it is, plain words
+#   zone:     desk | maker-bench | shelving | alex | closet | floor-other
+#   category: tools | electronics | cables | av-camera | computing | paper |
+#             books | parts | supplies | furniture | decor | other
+#   qty:      number or "~40"
+#   photo:    optional path under pulses/002-declutter/
+#   notes:    optional, one line
+#
+# Example (delete when the first real entry lands):
+# - id: maker-bench-01
+#   name: soldering station + tips
+#   zone: maker-bench
+#   category: tools
+#   qty: 1
+#   photo: pulses/002-declutter/maker-bench-drawer2.jpg
+#   notes: ""
+
+items: []
