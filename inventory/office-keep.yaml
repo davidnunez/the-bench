@@ -6,7 +6,7 @@
 # Fields:
 #   id:       <zone>-<nn>
 #   name:     what it is, plain words
-#   zone:     desk | maker-bench | shelving | alex | closet | floor-other
+#   zone:     west | south | east | desk | closet   (walls, as named in the 2026-11-17 sweep)
 #   category: tools | electronics | cables | av-camera | computing | paper |
 #             books | parts | supplies | furniture | decor | other
 #   qty:      number or "~40"
