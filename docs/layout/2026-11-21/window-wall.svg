@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="900" fill="#f5efe2"/>
+<text x="30" y="40" font-size="26" font-weight="bold" fill="#1a1820">Wall 2 · WINDOW WALL (facing it)</text>
+<text x="30" y="66" font-size="16" fill="#4a2a57">Alex wall is on your LEFT, desk wall on your RIGHT. Furniture greyed = movable.</text>
+<rect x="80" y="100" width="740" height="520" fill="#fff" stroke="#1a1820" stroke-width="4"/>
+<line x1="40" y1="620" x2="860" y2="620" stroke="#1a1820" stroke-width="6"/>
+<rect x="80" y="600" width="740" height="20" fill="#e8e2d4" stroke="#1a1820" stroke-width="1"/>
+<text x="20" y="645" font-size="14">floor</text>
+<!-- window -->
+<rect x="540" y="190" width="200" height="250" fill="#cfe3ef" stroke="#1a1820" stroke-width="4"/>
+<line x1="640" y1="190" x2="640" y2="440" stroke="#1a1820" stroke-width="2"/>
+<rect x="525" y="175" width="230" height="280" fill="none" stroke="#4a2a57" stroke-width="3" stroke-dasharray="8 4"/>
+<text x="600" y="320" font-size="20" font-weight="bold">WINDOW</text>
+<text x="560" y="470" font-size="13" fill="#4a2a57">dashed = outer edge of trim</text>
+<!-- movable furniture -->
+<g opacity="0.35">
+<rect x="110" y="470" width="260" height="150" fill="#ddd" stroke="#555"/><text x="170" y="545" font-size="15">IKEA desk + bins</text>
+<rect x="385" y="500" width="110" height="120" fill="#ddd" stroke="#555"/><text x="392" y="560" font-size="13">file cabinet</text>
+<rect x="510" y="560" width="50" height="60" fill="#ddd" stroke="#555"/><text x="505" y="552" font-size="12">trash</text>
+</g>
+<g fill="#c63c82" font-size="22" font-weight="bold" stroke-width="2">
+<line x1="80" y1="88" x2="820" y2="88" stroke="#c63c82"/><text x="440" y="84">A</text>
+<line x1="80" y1="160" x2="525" y2="160" stroke="#c63c82"/><text x="290" y="154">B</text>
+<line x1="540" y1="210" x2="740" y2="210" stroke="#c63c82"/><text x="630" y="235">C</text>
+<line x1="770" y1="440" x2="770" y2="620" stroke="#c63c82"/><text x="778" y="540">D</text>
+<line x1="800" y1="190" x2="800" y2="440" stroke="#c63c82"/><text x="806" y="320">E</text>
+<line x1="755" y1="160" x2="820" y2="160" stroke="#c63c82"/><text x="775" y="154">F</text>
+<line x1="60" y1="600" x2="60" y2="620" stroke="#c63c82"/><text x="38" y="600">G</text>
+</g>
+<g font-size="19" fill="#1a1820">
+<text x="30" y="700"><tspan font-weight="bold" fill="#c63c82">A</tspan> wall length, corner to corner</text>
+<text x="30" y="730"><tspan font-weight="bold" fill="#c63c82">B</tspan> left corner → left edge of window TRIM   <tspan font-weight="bold" fill="#c63c82">F</tspan> right trim edge → right corner</text>
+<text x="30" y="760"><tspan font-weight="bold" fill="#c63c82">C</tspan> window glass width (+ trim width if easy)</text>
+<text x="30" y="790"><tspan font-weight="bold" fill="#c63c82">D</tspan> floor → sill   <tspan font-weight="bold" fill="#c63c82">E</tspan> window height (sill → top of opening)</text>
+<text x="30" y="820"><tspan font-weight="bold" fill="#c63c82">G</tspan> baseboard height</text>
+<text x="30" y="850">+ outlets, switches, vents, radiator: distance from left corner, height</text>
+</g>
+</svg>

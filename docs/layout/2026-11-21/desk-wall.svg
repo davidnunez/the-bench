@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="900" fill="#f5efe2"/>
+<text x="30" y="40" font-size="26" font-weight="bold" fill="#1a1820">Wall 3 · DESK WALL (facing it)</text>
+<text x="30" y="66" font-size="16" fill="#4a2a57">Window wall on your LEFT, door wall on your RIGHT. Closet sticks out toward you.</text>
+<!-- elevation -->
+<rect x="80" y="100" width="740" height="430" fill="#fff" stroke="#1a1820" stroke-width="4"/>
+<line x1="40" y1="530" x2="860" y2="530" stroke="#1a1820" stroke-width="6"/>
+<!-- closet box face -->
+<rect x="580" y="100" width="240" height="430" fill="#efe6f2" stroke="#4a2a57" stroke-width="4"/>
+<rect x="620" y="170" width="140" height="360" fill="#fff" stroke="#1a1820" stroke-width="3"/>
+<circle cx="745" cy="360" r="5" fill="#1a1820"/>
+<text x="635" y="150" font-size="17" font-weight="bold" fill="#4a2a57">CLOSET (juts out)</text>
+<text x="650" y="330" font-size="15">closet door</text>
+<!-- vent -->
+<rect x="130" y="505" width="70" height="18" fill="#888"/><text x="128" y="497" font-size="12">vent?</text>
+<!-- movable -->
+<g opacity="0.35"><rect x="240" y="400" width="300" height="130" fill="#ddd" stroke="#555"/><text x="330" y="470" font-size="15">main desk</text>
+<rect x="250" y="230" width="280" height="8" fill="#555"/><rect x="250" y="290" width="280" height="8" fill="#555"/><text x="320" y="222" font-size="13">shelves above desk</text></g>
+<g fill="#c63c82" font-size="22" font-weight="bold" stroke-width="2">
+<line x1="80" y1="88" x2="580" y2="88" stroke="#c63c82"/><text x="320" y="84">A</text>
+<line x1="580" y1="88" x2="820" y2="88" stroke="#c63c82"/><text x="690" y="84">B</text>
+<line x1="620" y1="545" x2="760" y2="545" stroke="#c63c82"/><text x="682" y="570">D</text>
+<line x1="780" y1="170" x2="780" y2="530" stroke="#c63c82"/><text x="788" y="360">E</text>
+<line x1="80" y1="545" x2="130" y2="545" stroke="#c63c82"/><text x="95" y="570">F</text>
+</g>
+<!-- plan inset -->
+<text x="80" y="610" font-size="16" font-weight="bold" fill="#1a1820">From above:</text>
+<line x1="80" y1="630" x2="560" y2="630" stroke="#1a1820" stroke-width="4"/>
+<text x="250" y="623" font-size="13">desk wall</text>
+<rect x="400" y="630" width="160" height="70" fill="#efe6f2" stroke="#4a2a57" stroke-width="3"/><text x="440" y="672" font-size="14">closet</text>
+<line x1="560" y1="630" x2="560" y2="740" stroke="#1a1820" stroke-width="4"/><text x="568" y="720" font-size="13">door wall</text>
+<line x1="380" y1="630" x2="380" y2="700" stroke="#c63c82" stroke-width="2"/><text x="355" y="675" font-size="22" font-weight="bold" fill="#c63c82">C</text>
+<text x="80" y="680" font-size="14" fill="#1a1820">room side ↓</text>
+<g font-size="18" fill="#1a1820">
+<text x="30" y="775"><tspan font-weight="bold" fill="#c63c82">A</tspan> left corner → side of closet   <tspan font-weight="bold" fill="#c63c82">B</tspan> closet front width (to door wall)</text>
+<text x="30" y="803"><tspan font-weight="bold" fill="#c63c82">C</tspan> how far the closet sticks out from the desk wall</text>
+<text x="30" y="831"><tspan font-weight="bold" fill="#c63c82">D</tspan> closet door width   <tspan font-weight="bold" fill="#c63c82">E</tspan> closet door height   <tspan font-weight="bold" fill="#c63c82">F</tspan> vent: from left corner (+ size)</text>
+<text x="30" y="859">+ outlets / switches: from left corner, height ("hard to reach" is fine)</text>
+</g>
+</svg>

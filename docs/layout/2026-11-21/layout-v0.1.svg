@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="900" fill="#f5efe2"/>
+<text x="30" y="40" font-size="24" font-weight="bold" fill="#1a1820">Layout v0.1: decisions so far (to scale, 11/21)</text>
+<text x="30" y="64" font-size="14" fill="#4a2a57">Locked: T11 desk wall · T12 camera · T13 bar · T14 key light. Proposed: T15 maker bench (dashed).</text>
+<rect x="150.0" y="110.0" width="596.4" height="672.0" fill="#fff" stroke="#1a1820" stroke-width="6"/>
+<defs><clipPath id="r"><rect x="150.0" y="110.0" width="596.4" height="672.0"/></clipPath></defs>
+<polygon clip-path="url(#r)" points="340.4,143.6 -123.73833217858811,775.4477732828364 804.5383321785881,775.4477732828364" fill="#ec6a43" opacity="0.10" stroke="#ec6a43" stroke-dasharray="4 4"/>
+<line x1="150.0" y1="782.0" x2="746.4" y2="782.0" stroke="#4a2a57" stroke-width="10"/>
+<text x="250.8" y="812.0" font-size="16" font-weight="bold" fill="#4a2a57">ALEX WALL = ON-CAMERA WALL (T11)</text>
+<rect x="539.2" y="110.0" width="207.2" height="170.79999999999998" fill="#efe6f2" stroke="#4a2a57" stroke-width="3"/><text x="586.8" y="194.0" font-size="14" fill="#4a2a57">CLOSET</text>
+<path d="M738.0 280.79999999999995 L738.0 443.2 A162.39999999999998 162.39999999999998 0 0 1 575.5999999999999 280.79999999999995 Z" fill="#999" opacity="0.18"/>
+<path d="M746.4 530.0 L539.2 530.0 A207.2 207.2 0 0 1 746.4 322.79999999999995 Z" fill="#999" opacity="0.18"/>
+<text x="586.8" y="479.59999999999997" font-size="12" fill="#555">door swings:</text><text x="586.8" y="494.59999999999997" font-size="12" fill="#555">keep clear</text>
+<text x="754.4" y="434.79999999999995" font-size="13" font-weight="bold">DOOR</text>
+<line x1="150.0" y1="154.8" x2="150.0" y2="370.4" stroke="#7fb3d0" stroke-width="12"/><text x="40.0" y="261.2" font-size="14" font-weight="bold">WINDOW</text><text x="40.0" y="277.2" font-size="11">blackout curtain</text>
+<rect x="172.4" y="110.0" width="336.0" height="168.0" fill="#1a1820" opacity="0.85"/>
+<text x="228.39999999999998" y="182.8" font-size="15" font-weight="bold" fill="#f5efe2">MAIN DESK 60×30 (T11)</text>
+<rect x="250.8" y="126.8" width="179.2" height="5" fill="#f5efe2"/><text x="290.0" y="158.8" font-size="11" fill="#f5efe2">monitor</text>
+<circle cx="340.4" cy="157.6" r="7" fill="#ec6a43"/><text x="350.4" y="185.6" font-size="1" fill="#ec6a43" font-weight="bold"></text>
+<circle cx="340.4" cy="334.0" r="16" fill="#c63c82"/><text x="362.4" y="339.0" font-size="13" font-weight="bold" fill="#c63c82">you</text>
+<line x1="150.0" y1="233.2" x2="539.2" y2="233.2" stroke="#4a2a57" stroke-width="5" stroke-dasharray="12 6"/>
+<text x="318.0" y="233.2" dy="-6" font-size="12" font-weight="bold" fill="#4a2a57"></text>
+<text x="402.0" y="266.79999999999995" font-size="1" fill="none"></text>
+<circle cx="206.0" cy="233.2" r="18" fill="#f2c94c" stroke="#1a1820" stroke-width="2"/><text x="155.6" y="290.0" font-size="12" font-weight="bold">KEY (T14)</text>
+<rect x="323.6" y="278.0" width="33.599999999999994" height="10" fill="#1a1820"/><text x="362.79999999999995" y="294.79999999999995" font-size="11">mic drop</text>
+<rect x="150.0" y="412.4" width="145.6" height="369.59999999999997" fill="#ec6a43" opacity="0.25" stroke="#ec6a43" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="161.2" y="580.4" font-size="14" font-weight="bold" fill="#1a1820">MAKER</text><text x="161.2" y="598.4" font-size="14" font-weight="bold" fill="#1a1820">BENCH</text><text x="161.2" y="616.4" font-size="12">~66" (T15?)</text>
+<text x="318.0" y="670.0" font-size="13" fill="#555">open floor</text>
+<text x="30" y="830" font-size="14" fill="#1a1820">Shaded wedge = what the 16mm lens sees. It takes in the whole Alex wall + the bench end of the window wall.</text>
+<text x="30" y="852" font-size="14" fill="#1a1820">NOT PLACED: Alex units + 3D printer (on wheels; likely slide under work surfaces), baker's racks, shelves.</text>
+<text x="30" y="874" font-size="14" fill="#1a1820">Ceiling 108.5" · window sill 24.5" · window top ~91" · closet juts 30.5"</text>
+<text x="560" y="140" font-size="13" font-weight="bold" fill="#ec6a43">● CAMERA above monitor (T12)</text><text x="560" y="158" font-size="13" font-weight="bold" fill="#4a2a57">- - BAR @ ~96" (T13)</text></svg>

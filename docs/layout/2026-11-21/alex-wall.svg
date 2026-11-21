@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="900" fill="#f5efe2"/>
+<g font-size="19" fill="#1a1820">
+<text x="30" y="735"><tspan font-weight="bold" fill="#c63c82">A</tspan> wall length, corner to corner   <tspan font-weight="bold" fill="#c63c82">B</tspan> ceiling height</text>
+<text x="30" y="765"><tspan font-weight="bold" fill="#c63c82">C</tspan> left corner to Alex 1   <tspan font-weight="bold" fill="#c63c82">D</tspan> Alex width (+ depth)   <tspan font-weight="bold" fill="#c63c82">E</tspan> gap between Alexes</text>
+<text x="30" y="795"><tspan font-weight="bold" fill="#c63c82">F</tspan> Alex height   <tspan font-weight="bold" fill="#c63c82">G</tspan> shelf width + where it starts from the left corner</text>
+<text x="30" y="825"><tspan font-weight="bold" fill="#c63c82">H</tspan> floor to each shelf (or lowest + spacing)</text>
+<text x="30" y="855">+ any outlets / switches on this wall: distance from left corner, height</text>
+</g>
+<text x="30" y="40" font-size="26" font-weight="bold" fill="#1a1820">Wall 1 · ALEX WALL (facing it)</text>
+<text x="30" y="66" font-size="16" fill="#4a2a57">Rough sketch, not to scale. Letters = what to measure.</text>
+<!-- wall -->
+<rect x="80" y="100" width="740" height="520" fill="#fff" stroke="#1a1820" stroke-width="4"/>
+<line x1="40" y1="620" x2="860" y2="620" stroke="#1a1820" stroke-width="6"/>
+<text x="20" y="645" font-size="14" fill="#1a1820">floor</text>
+<!-- shelves on standards -->
+<g stroke="#4a2a57" stroke-width="3">
+<line x1="330" y1="130" x2="330" y2="420"/><line x1="660" y1="130" x2="660" y2="420"/>
+</g>
+<g fill="#4a2a57"><rect x="290" y="160" width="410" height="8"/><rect x="290" y="230" width="410" height="8"/><rect x="290" y="300" width="410" height="8"/><rect x="290" y="370" width="410" height="8"/></g>
+<text x="710" y="170" font-size="15" fill="#4a2a57">wall shelves</text>
+<text x="710" y="190" font-size="13" fill="#4a2a57">(how many? where?)</text>
+<!-- alex units -->
+<rect x="150" y="470" width="180" height="150" fill="#fff" stroke="#1a1820" stroke-width="3"/>
+<rect x="345" y="470" width="180" height="150" fill="#fff" stroke="#1a1820" stroke-width="3"/>
+<g stroke="#1a1820" stroke-width="1.5"><line x1="150" y1="495" x2="330" y2="495"/><line x1="150" y1="520" x2="330" y2="520"/><line x1="150" y1="545" x2="330" y2="545"/><line x1="150" y1="570" x2="330" y2="570"/><line x1="150" y1="595" x2="330" y2="595"/>
+<line x1="345" y1="495" x2="525" y2="495"/><line x1="345" y1="520" x2="525" y2="520"/><line x1="345" y1="545" x2="525" y2="545"/><line x1="345" y1="570" x2="525" y2="570"/><line x1="345" y1="595" x2="525" y2="595"/></g>
+<text x="205" y="615" font-size="15" font-weight="bold">ALEX 1</text><text x="400" y="615" font-size="15" font-weight="bold">ALEX 2</text>
+<!-- printer -->
+<rect x="175" y="400" width="130" height="70" fill="#ec6a43" opacity="0.85"/><text x="190" y="440" font-size="14" fill="#1a1820">Bambu A1</text>
+<rect x="400" y="445" width="110" height="25" fill="#1a1820" opacity="0.7"/><text x="352" y="440" font-size="12">openGrid stack</text>
+<!-- shredder -->
+<rect x="560" y="520" width="60" height="100" fill="#888"/><text x="555" y="512" font-size="12">shredder?</text>
+<!-- rack at left -->
+<rect x="85" y="300" width="40" height="320" fill="none" stroke="#888" stroke-dasharray="6 4"/><text x="86" y="292" font-size="12" fill="#666">rack</text>
+<!-- dims -->
+<g fill="#c63c82" font-size="22" font-weight="bold">
+<line x1="80" y1="88" x2="820" y2="88" stroke="#c63c82" stroke-width="2"/><text x="440" y="84">A</text>
+<line x1="840" y1="100" x2="840" y2="620" stroke="#c63c82" stroke-width="2"/><text x="848" y="370">B</text>
+<line x1="80" y1="655" x2="150" y2="655" stroke="#c63c82" stroke-width="2"/><text x="100" y="680">C</text>
+<line x1="150" y1="640" x2="330" y2="640" stroke="#c63c82" stroke-width="2"/><text x="230" y="680">D</text>
+<line x1="330" y1="655" x2="345" y2="655" stroke="#c63c82" stroke-width="2"/><text x="328" y="680">E</text>
+<line x1="135" y1="470" x2="135" y2="620" stroke="#c63c82" stroke-width="2"/><text x="112" y="550">F</text>
+<line x1="290" y1="140" x2="700" y2="140" stroke="#c63c82" stroke-width="2"/><text x="490" y="134">G</text>
+<line x1="760" y1="374" x2="760" y2="620" stroke="#c63c82" stroke-width="2"/><text x="768" y="500">H</text>
+</g>
+</svg>
