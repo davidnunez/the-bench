@@ -6,7 +6,7 @@ Budget: reasonable, from the business account (David, 2026-11-21); no need to wa
 | # | Item | For | Decision |
 |---|---|---|---|
 | 1 | Deep plum paint for the Alex wall (~106"×108", ~80 sq ft, 1 gal + primer), color-matched to a filament swatch, + rollers/tape | on-camera wall | T19 |
-| 2 | Counter top ~62"×24" + maker bench top ~66"×26" (one L, 30" high, Alexes roll under) + legs/brackets | the making L | T15, T16 |
+| 2 | **Warm wood** counter top ~62"×24" + maker bench top ~66"×26" (T29) (one L, 30" high, Alexes roll under) + legs/brackets | the making L | T15, T16 |
 | 3 | Horizontal spring pole ~1.5–2.7 m (spans 69.5") or pipe + wall flanges; super clamps; a drop for the key light; a drop arm for the mic | the bar over the desk | T13 |
 | 4 | Shelf board ≥42" + brackets above the door; matching closed boxes | slow storage | T23 |
 | 5 | Shallow shelf (~8") on the closet side face for the scanner | paper station | T18, T24 |
@@ -31,3 +31,6 @@ Budget: reasonable, from the business account (David, 2026-11-21); no need to wa
 - High perimeter shelving (start: over the door + high above the desk, clear of the bar at ~96")
 - Per-object spotlights on the gallery wall
 - Mic upgrade (MOVO VXR10 open to replacement)
+- Monitor light bar for the main desk (T30)
+- Plants: 1–2 on the gallery grid, 1 by the window (T30)
+- 1–2 warm practicals in frame on the Alex wall, ideally handmade/printed (T31)
