@@ -60,3 +60,5 @@
 - DCL-T21 locked (direction): openGrid mounted UNDER work surfaces for cable management everywhere (power strips, cable runs, shredder cord). Laptop mounted HORIZONTALLY under the main desk on Underware/3D-printed rails on openGrid.
 - DCL-T22 locked: low-pile/flat-weave rug ~5x7 ft on the open floor (acoustics; chair + roll-out surface must still roll).
 - DCL-T23 locked: shelf above the door (23.75" space, >=42" wide), closed matching boxes for slow storage (archive notebooks, old-video kit, spare cables). Direction: high perimeter shelving around the room over time, starting with over-door + high above-desk (must clear the T13 bar at ~96").
+- DCL-T24 locked: scanner runs ALONG the closet side face on a shallow (~8") shelf; shift the desk toward the window corner only as much as needed for the sit/stand travel to clear it. Fallback: scanner on a desk riser in the desk's back-right corner (minimally intrusive).
+- Scanner folded width < 8" -> fits the 8" shelf; desk needs to slide only ~2.5" toward the window (gap 5.5" -> 8").
