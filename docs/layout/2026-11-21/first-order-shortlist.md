@@ -28,3 +28,11 @@ Research only; nothing bought. ⚠ = unverified (source blocked or not checked).
 - IKEA KARLBY birch veneer 74", $199 / 98", $259 (both "Last chance"); depth ~25⅝" ⚠.
 - Clearance: 1.5" top at 30" → **28.5" underside**; the Alex (~26.4" on casters) clears.
 - Support: **wall cleat into studs along the back edge + 2 front legs** (IKEA OLOV $10, 23⅝–35⅜", 13 kg/leg, or 28" hairpins), placed after measuring where the Alex casters roll.
+
+## 3b. Cut + FINISHED bamboo tops (DCL-T36 research, ~17:55)
+- Jarvis bamboo top = ¾" thick, UV-cured topcoat (Herman Miller/DWR); Fully shut down 2023-04-20; HM sells tops only with a full desk.
+- **UPLIFT bamboo desktop**: 60x24 and 72x24 listed (also 30"-deep sizes), 1" thick, "UV-cured finish", natural/dark/black bamboo; 60x24 "+$439", 72x24 "+$509" ⚠ (likely full price); ships same day, free shipping. https://checkout.upliftdesk.com/bamboo-desktops-by-uplift-desk
+- **VIVO solid bamboo**: DESK-TOP60O 59"x23.6"x0.75", ~$169.99 (Walmart https://www.walmart.com/ip/1106570887); 70.9"x29.5" on Wayfair $349.99 ⚠ (snippet only).
+- **Officelogix refurbished Jarvis bamboo top** 60"x27"x¾", $275 ⚠ (stock/condition unverified). https://www.officelogixshop.com/products/herman-miller-jarvis-bamboo-desktop-60-x-27-top-only
+- Fit check (layout v0.3 plan coords): counter 60x24 on the Alex wall x 24–84 (clears tall storage at 90.5); bench 72x24 on the window wall y 48–120 (window trim ends at 46.5 → 1.5" margin). Both fit.
+- Dead ends: HD/Lowe's bamboo = unfinished blanks; IKEA only a 98" veneer countertop; no Etsy cut+finish found.
