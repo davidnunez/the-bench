@@ -71,3 +71,11 @@
 - DCL-T34 locked: print openGrid for the Alex wall camera zone first (~35 boards of 8x8, estimate), matte black PLA (David has black PLA); count the existing panels first. ABS not used on the open-frame A1.
 - DCL-T35 locked: Manfrotto Autopole 2 (432-2,7B) + Super Clamp + Kupo baby drop pin + safety cable. DCL-T37 locked: grab 3 Behr swatches (Proper Purple P570-7, Purple Bloom S-H-680, Oriental Eggplant PPU17-02), pick against black PLA; 1 gal deep base + KILZ 2 Gray. DCL-T36 open: David wants tops that come cut + finished (no DIY cutting/finishing).
 - DCL-T36 in research: cut + finished tops matching the Fully Jarvis BAMBOO desk (Wayfair lead from David, Uplift, custom shops).
+- DCL-T39 locked: roll-out table stows under the maker bench; Alexes live under the counter.
+- DCL-T36 locked (Mon 2026-11-23): David ordering pre-finished ACACIA tops, 1.2" thick: counter 60x30 (deeper for the A1 bed travel + cable space; open floor shrinks ~66"->~60") and maker bench 72x24 (ends 1.5" short of the window trim). 60" may arrive Tue 11/24. Supersedes T32 (matching bamboo): desk stays bamboo, mismatch accepted. Roll-out 48x24 top NOT ordered yet (DCL-T41 open).
+- DCL-T40 locked (2026-11-23 14:1x): counter + bench fixed = wall cleat into studs along the back + 2 front legs each. David ordered BLACK legs (model not confirmed in-thread). Cleat still to buy (Home Depot run). Bench legs must leave a 48"+ gap for the roll-out.
+- DCL-T41 locked: roll-out top 48x24 acacia (1.2" pre-finished) ORDERED by David (2026-11-23). Base still needed: black steel frame on locking casters, ~26" so the table lands ~27.5" (stows under the bench; bench legs leave a 48"+ gap). Shot backgrounds come from mats, not the top.
+- Legs: black kept on purpose: black = the structure color (openGrid, pole, legs, roll-out frame).
+## Orders placed (David, Mon 2026-11-23)
+- Acacia tops, pre-finished 1.2": 60x30 (counter; may arrive Tue 11/24), 72x24 (bench), 48x24 (roll-out)
+- Black legs for the counter + bench
