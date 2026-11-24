@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="900" fill="#f5efe2"/>
+<text x="30" y="40" font-size="24" font-weight="bold" fill="#1a1820">Layout v0.4: top view, ordered surfaces (to scale)</text>
+<text x="30" y="64" font-size="14" fill="#4a2a57">Acacia 1.2" tops: counter 60×30 · bench 72×24 · roll-out 48×24 · black legs · all 30" high (roll-out ~27.5")</text>
+<rect x="150.0" y="120.0" width="596.4" height="672.0" fill="#fff" opacity="1" stroke="#1a1820" stroke-width="6"/>
+<line x1="150.0" y1="792.0" x2="746.4" y2="792.0" stroke="#4a2a57" stroke-width="14"/>
+<rect x="539.2" y="120.0" width="207.2" height="170.79999999999998" fill="#efe6f2" opacity="1" stroke="#4a2a57" stroke-width="3"/>
+<text x="598.0" y="209.6" font-size="13" font-weight="bold" fill="#4a2a57">CLOSET</text>
+<path d="M738.0 290.79999999999995 L738.0 453.2 A162.39999999999998 162.39999999999998 0 0 1 575.5999999999999 290.79999999999995 Z" fill="#999" opacity="0.15"/>
+<path d="M746.4 540.0 L539.2 540.0 A207.2 207.2 0 0 1 746.4 332.79999999999995 Z" fill="#999" opacity="0.15"/>
+<line x1="746.4" y1="318.79999999999995" x2="746.4" y2="554.0" stroke="#f5efe2" stroke-width="8"/>
+<text x="754.8" y="444.79999999999995" font-size="13" font-weight="bold" fill="#1a1820">DOOR</text>
+<line x1="150.0" y1="164.8" x2="150.0" y2="380.4" stroke="#7fb3d0" stroke-width="12"/>
+<text x="32.400000000000006" y="276.79999999999995" font-size="13" font-weight="bold" fill="#1a1820">WINDOW</text>
+<rect x="158.4" y="120.0" width="336.0" height="168.0" fill="#d9b77e" opacity="1" stroke="#1a1820" stroke-width="2"/>
+<text x="228.39999999999998" y="187.2" font-size="13" font-weight="bold" fill="#1a1820">MAIN DESK 60×30</text>
+<text x="228.39999999999998" y="215.2" font-size="11" font-weight="normal" fill="#1a1820">bamboo, sit/stand</text>
+<rect x="234.0" y="136.8" width="179.2" height="5" fill="#1a1820"/>
+<rect x="494.4" y="153.6" width="44.8" height="89.6" fill="#f2c94c" opacity="1" stroke="#1a1820" stroke-width="2"/>
+<text x="441.2" y="271.2" font-size="10" font-weight="bold" fill="#1a1820">scanner 8"</text>
+<line x1="150.0" y1="243.2" x2="539.2" y2="243.2" stroke="#4a2a57" stroke-width="5" stroke-dasharray="12 6"/>
+<circle cx="206.0" cy="243.2" r="16" fill="#f2c94c" stroke="#1a1820"/>
+<circle cx="326.4" cy="344.0" r="14" fill="#c63c82"/>
+<text x="346.0" y="349.6" font-size="12" font-weight="bold" fill="#c63c82">you</text>
+<rect x="150.0" y="388.79999999999995" width="134.39999999999998" height="403.2" fill="#b7793f" opacity="0.85" stroke="#1a1820" stroke-width="2"/>
+<text x="161.2" y="467.2" font-size="14" font-weight="bold" fill="#fff">BENCH</text>
+<text x="161.2" y="489.59999999999997" font-size="13" font-weight="bold" fill="#fff">72×24</text>
+<rect x="284.4" y="624.0" width="336.0" height="168.0" fill="#b7793f" opacity="0.85" stroke="#1a1820" stroke-width="2"/>
+<text x="318.0" y="674.4" font-size="14" font-weight="bold" fill="#fff">COUNTER 60×30</text>
+<rect x="301.2" y="685.5999999999999" width="147.83999999999997" height="105.83999999999999" fill="none" opacity="1" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="458.0" y="685.5999999999999" width="147.83999999999997" height="105.83999999999999" fill="none" opacity="1" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="323.6" y="747.1999999999999" font-size="11" font-weight="normal" fill="#fff">Alex</text>
+<text x="480.4" y="747.1999999999999" font-size="11" font-weight="normal" fill="#fff">Alex</text>
+<rect x="519.5999999999999" y="635.1999999999999" width="89.6" height="44.8" fill="#ec6a43" opacity="1" stroke="#1a1820" stroke-width="2"/>
+<text x="522.4" y="666.0" font-size="10" font-weight="bold" fill="#1a1820">A1 + AMS</text>
+<rect x="152.8" y="456.0" width="128.79999999999998" height="268.79999999999995" fill="none" opacity="1" stroke="#1a1820" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="158.4" y="702.4" font-size="11" font-weight="bold" fill="#1a1820">roll-out</text>
+<text x="158.4" y="719.1999999999999" font-size="11" font-weight="normal" fill="#1a1820">stowed</text>
+<rect x="284.4" y="411.2" width="268.79999999999995" height="134.39999999999998" fill="#b7793f" opacity="0.25" stroke="#b7793f" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="318.0" y="472.79999999999995" font-size="12" font-weight="bold" fill="#1a1820">ROLL-OUT 48×24 (in use)</text>
+<text x="318.0" y="495.2" font-size="11" font-weight="normal" fill="#1a1820">black caster frame, ~27.5"</text>
+<rect x="656.8" y="568.0" width="89.6" height="201.6" fill="#888" opacity="0.3" stroke="#555" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="659.5999999999999" y="652.0" font-size="10" font-weight="bold" fill="#1a1820">TALL</text>
+<text x="659.5999999999999" y="668.8" font-size="10" font-weight="bold" fill="#1a1820">STORAGE</text>
+<text x="295.6" y="590.4" font-size="11" font-weight="normal" fill="#555">open floor: 60" (desk → counter)</text>
+<text x="306.79999999999995" y="615.5999999999999" font-size="10" font-weight="normal" fill="#555">← 24" →</text>
+<text x="30" y="835" font-size="13" fill="#1a1820">Bench starts 1.5" past the window trim. Counter clears the tall storage by 6.5". Bench legs leave a 48"+ gap for the roll-out.</text>
+<text x="30" y="856" font-size="13" fill="#1a1820">Desk slides ~2.5" toward the window → 8" gap at the closet for the scanner shelf. Roll-out in use: its door-side corner touches the door swing by ~2.5" (shift it left a few inches).</text>
+<text x="30" y="877" font-size="13" fill="#1a1820">Plum line = Alex wall (on camera). Dashed purple = light bar ~96" up. Yellow circle = key light.</text>
+</svg>

@@ -79,3 +79,5 @@
 ## Orders placed (David, Mon 2026-11-23)
 - Acacia tops, pre-finished 1.2": 60x30 (counter; may arrive Tue 11/24), 72x24 (bench), 48x24 (roll-out)
 - Black legs for the counter + bench
+- Measured (David): with a 72" bench, only ~12" between the main desk and the bench corner; at 24" out the corner would be "literally jabbing me in the back".
+- DCL-T43 locked: bench top order CHANGED to 60x24 acacia (David). Bench now runs ~60" from the Alex corner along the window wall → ~24" clearance at the desk. Roll-out 48x24 still stows under it (bench legs must leave ~50"). Orders now: acacia 60x30 (counter), 60x24 (bench), 48x24 (roll-out), black legs.
