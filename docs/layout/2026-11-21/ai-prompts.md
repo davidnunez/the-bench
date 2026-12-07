@@ -1,7 +1,9 @@
 # ChatGPT image prompts: office layout v0.3 (2026-11-21)
 
 Prompts only (text). Any images they produce are AI-generated: for private imagining, never committed or published (brand rule: no AI imagery in public).
+
 Tip: attach ~/src/the-bench/docs/layout/2026-11-21/layout-v0.3.png (the to-scale floor plan) to the first message.
+
 Paste PROMPT 1 first. Then send the follow-ups (2–4) in the same chat so it keeps the room consistent.
 
 ---
@@ -13,6 +15,7 @@ Photorealistic interior photograph of a small home office / maker studio, about 
 CAMERA: Sony a6400 with a 16mm lens on an APS-C sensor (24mm full-frame equivalent, about 73° horizontal field of view). The camera is at seated eye level (47" off the floor), standing at the main desk against one wall and looking straight across the room at the opposite wall, which is about 9 ft away. This is the background of a YouTube talking-head shot, with the seat empty.
 
 THE BACK WALL (fills the frame, 106" wide):
+
 - The whole wall is painted a deep, matte aubergine plum (close to #4a2a57, darker in the shadows).
 - A continuous built-in counter runs along the bottom: 30" high, 24" deep, with a warm natural wood top (oak or butcher block), on simple black legs. Two white IKEA Alex 6-drawer units on casters are rolled underneath.
 - At the LEFT end of the counter: a Bambu Lab A1 3D printer with the AMS Lite filament unit on top, four colored spools showing.

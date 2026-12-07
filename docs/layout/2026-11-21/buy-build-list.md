@@ -3,6 +3,7 @@
 Budget: reasonable, from the business account (David, 2026-11-21); no need to wait on the Lauren talk. Nothing gets ordered from this list without David's yes.
 
 ## Needed for install day (paint before move-in)
+
 | # | Item | For | Decision |
 |---|---|---|---|
 | 1 | Deep plum paint for the Alex wall (~106"×108", ~80 sq ft, 1 gal + primer), color-matched to a filament swatch, + rollers/tape | on-camera wall | T19 |
@@ -12,6 +13,7 @@ Budget: reasonable, from the business account (David, 2026-11-21); no need to wa
 | 5 | Shallow shelf (~8") on the closet side face for the scanner | paper station | T18, T24 |
 
 ## Soon after
+
 | # | Item | For | Decision |
 |---|---|---|---|
 | 6 | Warm LED strip 2700–3000K, dimmable, + power supply + smart plug | Alex wall wash | T20 |
